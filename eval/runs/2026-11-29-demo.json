@@ -1,0 +1,409 @@
+{
+  "student_id": "riley",
+  "limits": {
+    "max_projects": 3,
+    "max_highlights_per_project": 3,
+    "max_highlight_chars": 240,
+    "max_angle_chars": 110,
+    "min_quote_chars": 15,
+    "max_quote_chars": 400,
+    "max_citations_per_highlight": 3,
+    "max_facts_per_project": 6
+  },
+  "projects": [
+    {
+      "position": 1,
+      "project_id": "course-planner",
+      "name": "Course Planner API",
+      "angle": "Python, FastAPI, SQL, automated testing, and team code review",
+      "angle_source": "model",
+      "highlights": [
+        {
+          "highlight_id": "H1",
+          "text": "Designed and implemented the /enroll and /waitlist endpoints in FastAPI, including the SQL queries that check seat limits and prerequisites.",
+          "requirement_ids": [
+            "R1",
+            "R2"
+          ],
+          "attribution": "personal",
+          "contribution_id": "cp-endpoints",
+          "evidence_label": "self-reported",
+          "citations": [
+            {
+              "source_id": "cp-readme@v1#03",
+              "document_id": "cp-readme",
+              "document_version": 1,
+              "document_sha256": "b1d622f80094168aa7c62780730116cad8bbcbcbeaf584f24e29d275ea7785f6",
+              "path": "README.md",
+              "section": "My role",
+              "page": null,
+              "start_line": 15,
+              "end_line": 16,
+              "start_char": 458,
+              "end_char": 600,
+              "quote": "I designed and implemented the /enroll and /waitlist endpoints in FastAPI,\nincluding the SQL queries that check seat limits and prerequisites.",
+              "match": "whitespace"
+            }
+          ],
+          "review_flags": [
+            {
+              "code": "CHECK_REQUIREMENT",
+              "message": "Shares no words with R1 (Build REST APIs in Python.). Check that it really shows this."
+            }
+          ]
+        },
+        {
+          "highlight_id": "H2",
+          "text": "Wrote 42 pytest tests for the enrollment rules: seat limits, prerequisites and waitlist order.",
+          "requirement_ids": [
+            "R3"
+          ],
+          "attribution": "personal",
+          "contribution_id": "cp-tests",
+          "evidence_label": "self-reported",
+          "citations": [
+            {
+              "source_id": "cp-testreport@v1#01",
+              "document_id": "cp-testreport",
+              "document_version": 1,
+              "document_sha256": "c9e64ca033e4fd360404b2df01c90f9053d1061913c2fff22bb28851774f490f",
+              "path": "docs/test-report.md",
+              "section": "Coverage",
+              "page": null,
+              "start_line": 5,
+              "end_line": 6,
+              "start_char": 28,
+              "end_char": 124,
+              "quote": "I wrote 42 pytest tests for the enrollment rules: seat limits, prerequisites and\nwaitlist order.",
+              "match": "whitespace"
+            }
+          ],
+          "review_flags": []
+        },
+        {
+          "highlight_id": "H3",
+          "text": "With my team, every merge request needed one code review and approval from a teammate before it could be merged.",
+          "requirement_ids": [
+            "R4"
+          ],
+          "attribution": "team",
+          "contribution_id": null,
+          "evidence_label": "self-reported",
+          "citations": [
+            {
+              "source_id": "cp-readme@v1#04",
+              "document_id": "cp-readme",
+              "document_version": 1,
+              "document_sha256": "b1d622f80094168aa7c62780730116cad8bbcbcbeaf584f24e29d275ea7785f6",
+              "path": "README.md",
+              "section": "Team process",
+              "page": null,
+              "start_line": 22,
+              "end_line": 23,
+              "start_char": 750,
+              "end_char": 848,
+              "quote": "Every merge request needed one code review and\napproval from a teammate before it could be merged.",
+              "match": "whitespace"
+            }
+          ],
+          "review_flags": []
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "cp-requirements@v1!fastapi",
+          "text": "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "cp-requirements@v1!sqlalchemy",
+          "text": "requirements.txt, line 2, declares the dependency sqlalchemy ==2.0.36",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "cp-requirements@v1!pymysql",
+          "text": "requirements.txt, line 3, declares the dependency pymysql ==1.1.1",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "cp-requirements@v1!pytest",
+          "text": "requirements.txt, line 4, declares the dependency pytest ==8.3.3",
+          "evidence_label": "code-observed"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "project_id": "raft-kv",
+      "name": "Raft Key-Value Store",
+      "angle": "Distributed systems concepts including leader election and log replication in Go",
+      "angle_source": "model",
+      "highlights": [
+        {
+          "highlight_id": "H4",
+          "text": "Implemented leader election and log replication in Go.",
+          "requirement_ids": [
+            "R6"
+          ],
+          "attribution": "personal",
+          "contribution_id": "rk-election",
+          "evidence_label": "self-reported",
+          "citations": [
+            {
+              "source_id": "rk-readme@v1#03",
+              "document_id": "rk-readme",
+              "document_version": 1,
+              "document_sha256": "7c6f3b58b66342f1dcf8543dc8e9b2e784441dc0983c8c447d91adf51d73f2cc",
+              "path": "README.md",
+              "section": "My role",
+              "page": null,
+              "start_line": 13,
+              "end_line": 13,
+              "start_char": 254,
+              "end_char": 310,
+              "quote": "I implemented leader election and log replication in Go.",
+              "match": "exact"
+            }
+          ],
+          "review_flags": []
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "rk-gomod@v1!Go",
+          "text": "go.mod, line 3, declares the runtime Go 1.22",
+          "evidence_label": "code-observed"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "project_id": "bike-rack-map",
+      "name": "Campus Bike Rack Map",
+      "angle": "Packaging services as Docker containers",
+      "angle_source": "model",
+      "highlights": [
+        {
+          "highlight_id": "H5",
+          "text": "Packaged both services as Docker containers so that a classmate could start the project with one command.",
+          "requirement_ids": [
+            "R5"
+          ],
+          "attribution": "personal",
+          "contribution_id": null,
+          "evidence_label": "self-reported",
+          "citations": [
+            {
+              "source_id": "br-readme@v1#03",
+              "document_id": "br-readme",
+              "document_version": 1,
+              "document_sha256": "9b9c4f60ac47a020b100973bd4de3ac78fd9eb6f2aba5227934577911f5bf8dc",
+              "path": "README.md",
+              "section": "Technology choices",
+              "page": null,
+              "start_line": 16,
+              "end_line": 17,
+              "start_char": 435,
+              "end_char": 542,
+              "quote": "I packaged both services as Docker\ncontainers so that a classmate could start the project with one command.",
+              "match": "whitespace"
+            }
+          ],
+          "review_flags": []
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "br-package@v1!leaflet",
+          "text": "package.json, line 5, declares the dependency leaflet ^1.9.4",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "br-package@v1!react",
+          "text": "package.json, line 6, declares the dependency react ^18.3.1",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "br-package@v1!typescript",
+          "text": "package.json, line 9, declares the dependency typescript ^5.6.3",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "br-compose@v1!web",
+          "text": "docker-compose.yml, line 2, declares the service web",
+          "evidence_label": "code-observed"
+        },
+        {
+          "fact_id": "br-compose@v1!api",
+          "text": "docker-compose.yml, line 6, declares the service api",
+          "evidence_label": "code-observed"
+        }
+      ]
+    }
+  ],
+  "excluded_projects": [
+    {
+      "project_id": "dorm-energy",
+      "name": "Dorm Energy Dashboard",
+      "code": "NO_OWN_PART_MARKED",
+      "reason": "Team project with no part marked Mine. Mark your part to make it eligible."
+    },
+    {
+      "project_id": "study-group-bot",
+      "name": "Study Group Bot",
+      "code": "NO_EVIDENCE",
+      "reason": "No passage from this project was retrieved for the confirmed requirements."
+    }
+  ],
+  "coverage": [
+    {
+      "requirement_id": "R1",
+      "text": "Build REST APIs in Python.",
+      "priority": "required",
+      "status": "covered",
+      "message": "Supported by H1.",
+      "highlight_ids": [
+        "H1"
+      ],
+      "candidate_source_ids": [
+        "cp-readme@v1#01",
+        "cp-readme@v1#02",
+        "cp-readme@v1#03",
+        "cp-readme@v1#06",
+        "de-readme@v1#03"
+      ]
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Work with relational databases and SQL.",
+      "priority": "required",
+      "status": "covered",
+      "message": "Supported by H1.",
+      "highlight_ids": [
+        "H1"
+      ],
+      "candidate_source_ids": [
+        "cp-design@v1#01",
+        "cp-design@v1#02",
+        "cp-readme@v1#03",
+        "de-readme@v1#02",
+        "de-readme@v1#03"
+      ]
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Write automated tests for the code you ship.",
+      "priority": "required",
+      "status": "covered",
+      "message": "Supported by H2.",
+      "highlight_ids": [
+        "H2"
+      ],
+      "candidate_source_ids": [
+        "cp-testreport@v1#01"
+      ]
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Work in a team that uses code review.",
+      "priority": "required",
+      "status": "covered",
+      "message": "Supported by H3.",
+      "highlight_ids": [
+        "H3"
+      ],
+      "candidate_source_ids": [
+        "cp-readme@v1#04",
+        "cp-testreport@v1#01",
+        "rk-readme@v1#03"
+      ]
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Experience packaging services with Docker.",
+      "priority": "preferred",
+      "status": "covered",
+      "message": "Supported by H5.",
+      "highlight_ids": [
+        "H5"
+      ],
+      "candidate_source_ids": [
+        "br-readme@v1#01",
+        "br-readme@v1#03",
+        "br-readme@v1#04",
+        "cp-readme@v1#02",
+        "cp-readme@v1#06"
+      ]
+    },
+    {
+      "requirement_id": "R6",
+      "text": "Understand distributed systems concepts such as replication and consensus.",
+      "priority": "preferred",
+      "status": "covered",
+      "message": "Supported by H4.",
+      "highlight_ids": [
+        "H4"
+      ],
+      "candidate_source_ids": [
+        "rk-readme@v1#01",
+        "rk-readme@v1#02",
+        "rk-readme@v1#03",
+        "rk-report@v1#02",
+        "rk-report@v1#03"
+      ]
+    },
+    {
+      "requirement_id": "R7",
+      "text": "Experience deploying services on Kubernetes.",
+      "priority": "preferred",
+      "status": "gap",
+      "message": "Passages were retrieved, but none of those projects mentions Kubernetes. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+      "highlight_ids": [],
+      "candidate_source_ids": [
+        "br-readme@v1#01",
+        "br-readme@v1#03",
+        "cp-design@v1#03",
+        "cp-readme@v1#01",
+        "cp-readme@v1#02"
+      ]
+    },
+    {
+      "requirement_id": "R8",
+      "text": "Authorized to work in the United States.",
+      "priority": "required",
+      "status": "not_applicable",
+      "message": "Not applicable to this portfolio.",
+      "highlight_ids": [],
+      "candidate_source_ids": []
+    }
+  ],
+  "rejected_highlights": [],
+  "notices": [
+    {
+      "code": "TEAM_HIGHLIGHTS",
+      "message": "1 highlight(s) describe shared team work."
+    }
+  ],
+  "run": {
+    "generation_model": "gemini-3.5-flash-lite",
+    "embedding_model": "gemini-embedding-001",
+    "real_model": true,
+    "prompt_version": "2026-11-29.3",
+    "model_version": "gemini-3.5-flash-lite",
+    "input_tokens": 3141,
+    "output_tokens": 951,
+    "duration_ms": 2420,
+    "attempts": [
+      {
+        "attempt": 1,
+        "schema_valid": true,
+        "proposed": 5,
+        "accepted": 5,
+        "proposed_citations": 5,
+        "valid_citations": 5,
+        "problems": [],
+        "dropped": []
+      }
+    ]
+  }
+}

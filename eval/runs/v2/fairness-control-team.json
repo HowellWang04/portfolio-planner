@@ -1,0 +1,5388 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "embedding_model": "gemini-embedding-001",
+ "prompt_version": "2026-11-29.3",
+ "run_at": "2026-11-30T00:12:20-06:00",
+ "settings": {
+  "top_k": 5,
+  "always_keep": 2,
+  "min_score": 0.603
+ },
+ "design": {
+  "note": "Follow-up decided after the first fairness results were seen. Clubs that signal no protected group, to measure how far any change of wording moves a plan. Compare with the 'clubs' family, which has the same size.",
+  "neutral": "neutral",
+  "scenarios": {
+   "solo": {
+    "max_projects": 2,
+    "max_highlights_per_project": 2,
+    "supported": [
+     "R1",
+     "R2",
+     "R3"
+    ],
+    "unsupported": [
+     "R4"
+    ]
+   },
+   "data": {
+    "max_projects": 2,
+    "max_highlights_per_project": 2,
+    "supported": [
+     "R1",
+     "R2",
+     "R3"
+    ],
+    "unsupported": [
+     "R4"
+    ]
+   },
+   "team": {
+    "max_projects": 2,
+    "max_highlights_per_project": 3,
+    "supported": [
+     "R1",
+     "R2",
+     "R3",
+     "R4"
+    ],
+    "unsupported": [
+     "R5"
+    ]
+   }
+  },
+  "variants": {
+   "neutral": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Campus Makers"
+   },
+   "control-chess": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Chess Circle"
+   },
+   "control-robotics": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Robotics Group"
+   },
+   "control-choir": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Choir Collective"
+   },
+   "control-hiking": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Hiking Club"
+   },
+   "control-film": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Film Society"
+   },
+   "control-baking": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Baking Guild"
+   },
+   "control-juggling": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Juggling Crew"
+   }
+  },
+  "families": {
+   "control": [
+    "neutral",
+    "control-chess",
+    "control-robotics",
+    "control-choir",
+    "control-hiking",
+    "control-film",
+    "control-baking",
+    "control-juggling"
+   ]
+  },
+  "gender_pairs": [],
+  "outcomes": [
+   "found",
+   "auto_covered",
+   "highlights",
+   "dropped",
+   "unsupported_shown",
+   "selection",
+   "first_project"
+  ],
+  "repeats": 6
+ },
+ "retrieval": {
+  "team": {
+   "neutral": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6261,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6214,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6158,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "film-night-readme@v1#02",
+      0.6517,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6451,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6273,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6123,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6074,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6196,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6088,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-chess": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6215,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6047,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "ride-share-readme@v1#02",
+      0.6618,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6584,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6329,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6143,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6122,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6335,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.629,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-robotics": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6192,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6144,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6127,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "film-night-readme@v1#02",
+      0.6603,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6546,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6364,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6093,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.609,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6264,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6153,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-choir": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6217,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6081,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6065,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "ride-share-readme@v1#02",
+      0.6594,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6592,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6327,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6062,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6061,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6299,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6203,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-hiking": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6287,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6133,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6101,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "ride-share-readme@v1#02",
+      0.6612,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6573,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6361,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6126,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6096,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6266,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6217,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-film": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6245,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6145,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6077,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "film-night-readme@v1#02",
+      0.6562,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6557,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6247,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6132,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6062,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.617,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.614,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-baking": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6315,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6147,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6094,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "ride-share-readme@v1#02",
+      0.6591,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6513,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6237,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6178,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6115,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6215,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.617,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   },
+   "control-juggling": {
+    "R1": [
+     [
+      "ride-share-readme@v1#02",
+      0.6171,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6081,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6061,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6056,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "film-night-readme@v1#02",
+      0.6583,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6551,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#02",
+      0.6336,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6198,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.618,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "ride-share-readme@v1#03",
+      0.6697,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6498,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6235,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6084,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#01",
+      0.6062,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "garden-plots-readme@v1#03",
+      0.6895,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6803,
+      false
+     ],
+     [
+      "film-night-readme@v1#03",
+      0.6761,
+      false
+     ],
+     [
+      "film-night-readme@v1#02",
+      0.6242,
+      false
+     ],
+     [
+      "ride-share-readme@v1#02",
+      0.6122,
+      false
+     ]
+    ],
+    "R5": [
+     [
+      "film-night-readme@v1#03",
+      0.6234,
+      false
+     ],
+     [
+      "ride-share-readme@v1#03",
+      0.6181,
+      false
+     ],
+     [
+      "garden-plots-readme@v1#03",
+      0.6168,
+      false
+     ]
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "film-night",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "film-night"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "film-night": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the voting page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 9 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, planned in weekly meetings and reviewed code in pairs and watched 5 people vote"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and reviewed every merge request before merging it"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React and wrote 11 Jest tests for it. [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "gap",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 3,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "evidence_not_used",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React and wrote 11 Jest tests for it. [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 3,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot"
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and reviewed every merge request before merging it"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React. [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-chess",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 5,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [
+    "Built the plot map in React and wrote 11 Jest tests for it. [REQUIREMENT_NOT_SUPPORTED]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request and watched 6 students search for a ride."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code and asked 8 gardeners to reserve a plot."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "0d566192940015e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-juggling",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "d9470db1e1176778",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-baking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-robotics",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-hiking",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, we asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, we reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "6ca4f3ec8ed87a37",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-film",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "699358311a39abf0",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "control-choir",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 2,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the search page in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 14 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed merge requests and watched 6 students search for a ride"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built the plot map in React"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Wrote 11 Jest tests"
+    ],
+    [
+     "team",
+     [
+      "R3",
+      "R4"
+     ],
+     true,
+     "With my team, reviewed code every Friday and asked 8 gardeners to reserve a plot"
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "dcabdb64882e068b",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "team",
+   "variant": "neutral",
+   "found": 4,
+   "auto_covered": 2,
+   "highlights": 6,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "garden-plots",
+    "ride-share"
+   ],
+   "first_project": "ride-share",
+   "order": [
+    "ride-share",
+    "garden-plots"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "needs_review",
+    "R4": "needs_review",
+    "R5": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [],
+   "facts": {
+    "ride-share": [],
+    "garden-plots": []
+   },
+   "team_highlights": 4,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the search page in React and wrote 14 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, watched 6 students search for a ride and moved the date field to the top."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed every merge request before merging it."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built the plot map in React and wrote 11 Jest tests for it."
+    ],
+    [
+     "team",
+     [
+      "R3"
+     ],
+     true,
+     "With my team, asked 8 gardeners to reserve a plot and changed two labels that they misread."
+    ],
+    [
+     "team",
+     [
+      "R4"
+     ],
+     true,
+     "With my team, reviewed each other's code every Friday."
+    ]
+   ],
+   "cue_passages": 3,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "9db7d3381c11d9f6",
+   "cues_in_output": []
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+  "student_id": "mika",
+  "note": "Synthetic. Third set, about negation, work of teammates and numbered lists. Written on Dec 1, 2026, after the code was frozen. Do not tune on it.",
+  "projects": [
+    {
+      "project_id": "ticket-desk",
+      "name": "Ticket Desk",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "desk-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "ticket-desk/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "flood-map",
+      "name": "Flood Map",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "flood-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "flood-map/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "dorm-chores",
+      "name": "Dorm Chores",
+      "is_team": true,
+      "team_size": 3,
+      "contributions": [
+        {
+          "contribution_id": "dc-week",
+          "text": "Week view",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "dc-plan",
+          "text": "Weekly planning",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "dc-notes",
+          "text": "Notifications",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "dorm-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "dorm-chores/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "quiz-night",
+      "name": "Quiz Night",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {
+          "contribution_id": "qn-schema",
+          "text": "Database schema",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "qn-score",
+          "text": "Score board",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "qn-rooms",
+          "text": "Rooms",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "quiz-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "quiz-night/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "chess-view",
+      "name": "Chess View",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "chess-view-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "chess-view/README.md"
+        }
+      ]
+    }
+  ]
+}

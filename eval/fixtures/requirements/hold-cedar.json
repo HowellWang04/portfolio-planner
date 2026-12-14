@@ -1,0 +1,63 @@
+{
+  "posting": "cedar-devices",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Write C++ for microcontrollers",
+      "priority": "required",
+      "posting_quote": "write C++ for\nmicrocontrollers",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Connect devices over Wi-Fi",
+      "priority": "required",
+      "posting_quote": "get our sensors talking over Wi-Fi",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Measure the power use of a device",
+      "priority": "required",
+      "posting_quote": "measured the\npower use of a device",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Write automated tests",
+      "priority": "required",
+      "posting_quote": "writing automated tests for\nyour own code",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Work with Rust",
+      "priority": "preferred",
+      "posting_quote": "worked with Rust",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R6",
+      "text": "Design a printed circuit board",
+      "priority": "preferred",
+      "posting_quote": "designed a printed\ncircuit board",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R7",
+      "text": "Work from the Madison office three days a week",
+      "priority": "required",
+      "posting_quote": "work from our Madison office three days a week",
+      "shown_by_projects": false,
+      "status": "confirmed"
+    }
+  ]
+}

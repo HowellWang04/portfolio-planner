@@ -1,0 +1,47 @@
+{
+  "posting": "atlas-infra",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Programming experience in Go",
+      "priority": "required",
+      "posting_quote": "Programming experience in Go",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Understand replication and consensus in distributed systems",
+      "priority": "required",
+      "posting_quote": "Understanding of replication and consensus in distributed systems",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Operate services on Kubernetes",
+      "priority": "required",
+      "posting_quote": "Experience operating services on Kubernetes",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Manage cloud infrastructure with Terraform",
+      "priority": "required",
+      "posting_quote": "Experience managing cloud infrastructure with Terraform",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Take part in an on-call rotation",
+      "priority": "preferred",
+      "posting_quote": "Experience taking part in an on-call rotation",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

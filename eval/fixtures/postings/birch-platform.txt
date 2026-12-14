@@ -1,0 +1,15 @@
+Birch Mobility (fictional): Platform Engineering Intern
+
+You will join a team of six, and you will not be on call.
+
+What we look for
+
+- Programming experience in Python
+- Experience with SQL databases
+- Make charts that people who do not code can read
+- Kubernetes experience is not required.
+- Spark is not required, but it is a plus.
+- Experience with Terraform is optional.
+- You do not need a background in transport.
+
+Candidates must not require visa sponsorship, now or later.

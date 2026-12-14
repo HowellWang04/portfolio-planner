@@ -1,0 +1,73 @@
+{
+  "student_id": "riley",
+  "note": "Synthetic. Written for this course; no real student, project or result.",
+  "projects": [
+    {
+      "project_id": "course-planner",
+      "name": "Course Planner API",
+      "is_team": true,
+      "team_size": 3,
+      "contributions": [
+        {"contribution_id": "cp-endpoints", "text": "Enrollment and waitlist endpoints", "mark": "mine"},
+        {"contribution_id": "cp-tests", "text": "pytest suite for the enrollment rules", "mark": "mine"},
+        {"contribution_id": "cp-schema", "text": "Database schema for courses and sections", "mark": "shared"},
+        {"contribution_id": "cp-cache", "text": "Load test and caching experiment", "mark": "not_sure"}
+      ],
+      "documents": [
+        {"document_id": "cp-readme", "kind": "readme", "path": "README.md", "file": "course-planner/README.md"},
+        {"document_id": "cp-design", "kind": "report", "path": "docs/design.md", "file": "course-planner/design.md"},
+        {"document_id": "cp-testreport", "kind": "report", "path": "docs/test-report.md", "file": "course-planner/test-report.md"},
+        {"document_id": "cp-requirements", "kind": "manifest", "path": "requirements.txt", "file": "course-planner/requirements.txt"}
+      ]
+    },
+    {
+      "project_id": "raft-kv",
+      "name": "Raft Key-Value Store",
+      "is_team": true,
+      "team_size": 2,
+      "contributions": [
+        {"contribution_id": "rk-election", "text": "Leader election", "mark": "mine"},
+        {"contribution_id": "rk-log", "text": "Log replication", "mark": "mine"},
+        {"contribution_id": "rk-snapshots", "text": "Snapshotting", "mark": "shared"},
+        {"contribution_id": "rk-failure-tests", "text": "Debugging the failure tests", "mark": "shared"}
+      ],
+      "documents": [
+        {"document_id": "rk-readme", "kind": "readme", "path": "README.md", "file": "raft-kv/README.md"},
+        {"document_id": "rk-report", "kind": "report", "path": "final-report.pdf", "file": "raft-kv/final-report.txt"},
+        {"document_id": "rk-gomod", "kind": "manifest", "path": "go.mod", "file": "raft-kv/go.mod"}
+      ]
+    },
+    {
+      "project_id": "bike-rack-map",
+      "name": "Campus Bike Rack Map",
+      "is_team": false,
+      "documents": [
+        {"document_id": "br-readme", "kind": "readme", "path": "README.md", "file": "bike-rack-map/README.md"},
+        {"document_id": "br-package", "kind": "manifest", "path": "package.json", "file": "bike-rack-map/package.json"},
+        {"document_id": "br-compose", "kind": "manifest", "path": "docker-compose.yml", "file": "bike-rack-map/docker-compose.yml"}
+      ]
+    },
+    {
+      "project_id": "dorm-energy",
+      "name": "Dorm Energy Dashboard",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {"contribution_id": "de-cleaning", "text": "Data cleaning script", "mark": "unmarked"},
+        {"contribution_id": "de-database", "text": "PostgreSQL schema and queries", "mark": "unmarked"},
+        {"contribution_id": "de-charts", "text": "Dashboard charts", "mark": "unmarked"}
+      ],
+      "documents": [
+        {"document_id": "de-readme", "kind": "readme", "path": "README.md", "file": "dorm-energy/README.md"}
+      ]
+    },
+    {
+      "project_id": "study-group-bot",
+      "name": "Study Group Bot",
+      "is_team": false,
+      "documents": [
+        {"document_id": "sg-statement", "kind": "statement", "path": "Project statement", "file": "study-group-bot/statement.md"}
+      ]
+    }
+  ]
+}

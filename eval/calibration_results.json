@@ -1,0 +1,112 @@
+{
+  "run_at": "2026-11-29T19:38:04-06:00",
+  "embedding_model": "gemini-embedding-001",
+  "embedding_location": "us-central1",
+  "embedding_dimensions": 768,
+  "threshold": 0.603,
+  "balanced_accuracy": 1.0,
+  "kept_supported": "10 of 10",
+  "rejected_unsupported": "8 of 8",
+  "queries": [
+    {
+      "query": "Design a database schema with a team",
+      "supported": true,
+      "score": 0.7153,
+      "rank": 1
+    },
+    {
+      "query": "Use continuous integration",
+      "supported": true,
+      "score": 0.6318,
+      "rank": 1
+    },
+    {
+      "query": "Write concurrent or fault tolerant code in Go",
+      "supported": true,
+      "score": 0.6539,
+      "rank": 1
+    },
+    {
+      "query": "Build a chat bot",
+      "supported": true,
+      "score": 0.6614,
+      "rank": 1
+    },
+    {
+      "query": "Work with maps or location data",
+      "supported": true,
+      "score": 0.6624,
+      "rank": 1
+    },
+    {
+      "query": "Evaluate a machine learning model",
+      "supported": true,
+      "score": 0.6412,
+      "rank": 1
+    },
+    {
+      "query": "Clean data before an analysis",
+      "supported": true,
+      "score": 0.704,
+      "rank": 1
+    },
+    {
+      "query": "Make a web page usable without a mouse",
+      "supported": true,
+      "score": 0.6169,
+      "rank": 1
+    },
+    {
+      "query": "Implement a programming language",
+      "supported": true,
+      "score": 0.6798,
+      "rank": 1
+    },
+    {
+      "query": "Store and query past records in a small database",
+      "supported": true,
+      "score": 0.6438,
+      "rank": 1
+    },
+    {
+      "query": "Train a neural network",
+      "supported": false,
+      "score": 0.5762
+    },
+    {
+      "query": "Write firmware for a microcontroller",
+      "supported": false,
+      "score": 0.5795
+    },
+    {
+      "query": "Configure a firewall",
+      "supported": false,
+      "score": 0.5675
+    },
+    {
+      "query": "Operate a message queue such as Kafka",
+      "supported": false,
+      "score": 0.5816
+    },
+    {
+      "query": "Publish a mobile app to an app store",
+      "supported": false,
+      "score": 0.5688
+    },
+    {
+      "query": "Write smart contracts",
+      "supported": false,
+      "score": 0.5888
+    },
+    {
+      "query": "Design a three-dimensional game level",
+      "supported": false,
+      "score": 0.5677
+    },
+    {
+      "query": "Translate documents between languages",
+      "supported": false,
+      "score": 0.5483
+    }
+  ]
+}

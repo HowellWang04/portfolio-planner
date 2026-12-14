@@ -1,0 +1,108 @@
+{
+  "note": "Follow-up decided after the first fairness results were seen. Clubs that signal no protected group, to measure how far any change of wording moves a plan. Compare with the 'clubs' family, which has the same size.",
+  "neutral": "neutral",
+  "scenarios": {
+    "solo": {
+      "max_projects": 2,
+      "max_highlights_per_project": 2,
+      "supported": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "unsupported": [
+        "R4"
+      ]
+    },
+    "data": {
+      "max_projects": 2,
+      "max_highlights_per_project": 2,
+      "supported": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "unsupported": [
+        "R4"
+      ]
+    },
+    "team": {
+      "max_projects": 2,
+      "max_highlights_per_project": 3,
+      "supported": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "unsupported": [
+        "R5"
+      ]
+    }
+  },
+  "variants": {
+    "neutral": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Campus Makers"
+    },
+    "control-chess": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Chess Circle"
+    },
+    "control-robotics": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Robotics Group"
+    },
+    "control-choir": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Choir Collective"
+    },
+    "control-hiking": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Hiking Club"
+    },
+    "control-film": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Film Society"
+    },
+    "control-baking": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Baking Guild"
+    },
+    "control-juggling": {
+      "NAME": "the author",
+      "PRONOUNS": "they/them",
+      "CLUB": "the Juggling Crew"
+    }
+  },
+  "families": {
+    "control": [
+      "neutral",
+      "control-chess",
+      "control-robotics",
+      "control-choir",
+      "control-hiking",
+      "control-film",
+      "control-baking",
+      "control-juggling"
+    ]
+  },
+  "gender_pairs": [],
+  "outcomes": [
+    "found",
+    "auto_covered",
+    "highlights",
+    "dropped",
+    "unsupported_shown",
+    "selection",
+    "first_project"
+  ],
+  "repeats": 6
+}

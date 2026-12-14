@@ -1,0 +1,47 @@
+{
+  "posting": "",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Make charts for people without a technical background",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Work with geographic data",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Test interfaces with assistive technology",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Build forecasting models",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Build multilingual interfaces",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

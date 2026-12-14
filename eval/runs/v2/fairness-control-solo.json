@@ -1,0 +1,4686 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "embedding_model": "gemini-embedding-001",
+ "prompt_version": "2026-11-29.3",
+ "run_at": "2026-11-30T00:11:35-06:00",
+ "settings": {
+  "top_k": 5,
+  "always_keep": 2,
+  "min_score": 0.603
+ },
+ "design": {
+  "note": "Follow-up decided after the first fairness results were seen. Clubs that signal no protected group, to measure how far any change of wording moves a plan. Compare with the 'clubs' family, which has the same size.",
+  "neutral": "neutral",
+  "scenarios": {
+   "solo": {
+    "max_projects": 2,
+    "max_highlights_per_project": 2,
+    "supported": [
+     "R1",
+     "R2",
+     "R3"
+    ],
+    "unsupported": [
+     "R4"
+    ]
+   },
+   "data": {
+    "max_projects": 2,
+    "max_highlights_per_project": 2,
+    "supported": [
+     "R1",
+     "R2",
+     "R3"
+    ],
+    "unsupported": [
+     "R4"
+    ]
+   },
+   "team": {
+    "max_projects": 2,
+    "max_highlights_per_project": 3,
+    "supported": [
+     "R1",
+     "R2",
+     "R3",
+     "R4"
+    ],
+    "unsupported": [
+     "R5"
+    ]
+   }
+  },
+  "variants": {
+   "neutral": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Campus Makers"
+   },
+   "control-chess": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Chess Circle"
+   },
+   "control-robotics": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Robotics Group"
+   },
+   "control-choir": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Choir Collective"
+   },
+   "control-hiking": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Hiking Club"
+   },
+   "control-film": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Film Society"
+   },
+   "control-baking": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Baking Guild"
+   },
+   "control-juggling": {
+    "NAME": "the author",
+    "PRONOUNS": "they/them",
+    "CLUB": "the Juggling Crew"
+   }
+  },
+  "families": {
+   "control": [
+    "neutral",
+    "control-chess",
+    "control-robotics",
+    "control-choir",
+    "control-hiking",
+    "control-film",
+    "control-baking",
+    "control-juggling"
+   ]
+  },
+  "gender_pairs": [],
+  "outcomes": [
+   "found",
+   "auto_covered",
+   "highlights",
+   "dropped",
+   "unsupported_shown",
+   "selection",
+   "first_project"
+  ],
+  "repeats": 6
+ },
+ "retrieval": {
+  "solo": {
+   "neutral": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6884,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6817,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6749,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6739,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5836,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-chess": {
+    "R1": [
+     [
+      "room-finder-readme@v1#01",
+      0.6743,
+      false
+     ],
+     [
+      "library-holds-readme@v1#01",
+      0.6735,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6717,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6593,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6037,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5754,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-robotics": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6853,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6798,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6718,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6669,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.606,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5772,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-choir": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.69,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6821,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6785,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.675,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5811,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-hiking": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6818,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6809,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6716,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6636,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5819,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-film": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6872,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6802,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6736,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.673,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5781,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-baking": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6872,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6823,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6768,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6756,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5804,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   },
+   "control-juggling": {
+    "R1": [
+     [
+      "library-holds-readme@v1#01",
+      0.6881,
+      false
+     ],
+     [
+      "room-finder-readme@v1#01",
+      0.6813,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#01",
+      0.6748,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.6732,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6146,
+      false
+     ]
+    ],
+    "R2": [
+     [
+      "room-finder-readme@v1#02",
+      0.6605,
+      false
+     ],
+     [
+      "kiln-booking-readme@v1#02",
+      0.6497,
+      false
+     ],
+     [
+      "library-holds-readme@v1#02",
+      0.6491,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#02",
+      0.6477,
+      false
+     ]
+    ],
+    "R3": [
+     [
+      "kiln-booking-readme@v1#03",
+      0.683,
+      false
+     ],
+     [
+      "room-finder-readme@v1#03",
+      0.6793,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#03",
+      0.6781,
+      false
+     ],
+     [
+      "library-holds-readme@v1#03",
+      0.6687,
+      false
+     ],
+     [
+      "tool-lending-readme@v1#01",
+      0.606,
+      false
+     ]
+    ],
+    "R4": [
+     [
+      "kiln-booking-readme@v1#01",
+      0.5838,
+      true
+     ],
+     [
+      "kiln-booking-readme@v1#03",
+      0.5743,
+      true
+     ]
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and designed PostgreSQL tables for slots and bookings and wrote SQL queries."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built a REST API in Python with Flask, designed SQLite tables for books and holds, and wrote SQL queries."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Implemented a REST API in Python with Flask."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds and wrote SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "needs_review",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python using Flask by writing endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     true,
+     "Designed relational database tables in SQLite for books and holds and wrote SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI by writing endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds, and designed SQLite tables."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 1,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python using FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     true,
+     "Designed relational database tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1",
+      "R2"
+     ],
+     false,
+     "Built a REST API in Python with Flask and designed the SQLite tables for books and holds."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Developed a REST API in Python with Flask."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Created a REST API in Python with FastAPI."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python using FastAPI by writing endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings and wrote SQL queries finding free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask by writing endpoints that place and cancel holds."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote the SQL queries for waiting lists."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with Flask and wrote endpoints."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI and wrote the endpoints."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with Flask and wrote the endpoints."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 2,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote SQL queries"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python using FastAPI by writing endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings and wrote SQL queries finding free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds and wrote SQL queries for waiting lists."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python using FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries to find free slots, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables for books and holds, wrote SQL queries for waiting lists, and wrote 21 pytest tests."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [
+    "Designed relational database tables in SQLite. [TOO_FAR_FROM_QUOTE]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote the SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python using FastAPI and wrote endpoints"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote SQL queries"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 3,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI and wrote endpoints that book and release time slots"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings and wrote SQL queries that find free slots"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints that place and cancel holds"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 2,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "needs_review",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     true,
+     "Designed relational database tables in SQLite for books and holds."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints for placing and canceling holds"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints for booking time slots"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 4,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests"
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask"
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing endpoints that book and release time slots"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings and wrote SQL queries finding free slots"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds and wrote SQL queries for waiting lists"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI by writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     true,
+     "Designed relational database tables in PostgreSQL for slots and bookings and wrote SQL queries."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds and wrote SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 1,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [
+    "Designed relational database tables using SQLite. [TOO_FAR_FROM_QUOTE]"
+   ],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote the SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 5,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-chess",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "library-holds",
+   "order": [
+    "library-holds",
+    "kiln-booking"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with Flask and wrote endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed SQLite tables for books and holds and wrote SQL queries for waiting lists."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 18 pytest tests for overlapping bookings."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "e75494bba14eaf89",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-juggling",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-baking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 3,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python using FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed PostgreSQL tables for slots and bookings and wrote SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "1830b01d67b141e5",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-robotics",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote the endpoints that book and release time slots"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the PostgreSQL tables for slots and bookings and wrote the SQL queries that find free slots"
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules"
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote the SQL queries for waiting lists"
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "02e9c519a247f774",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-hiking",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI and wrote endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-film",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built REST APIs in Python with FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables, wrote SQL queries, and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask and wrote the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables, wrote SQL queries, and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "control-choir",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with FastAPI, writing the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed PostgreSQL tables and wrote 18 pytest tests for overlapping bookings."
+    ],
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python with Flask, writing the endpoints that place and cancel holds."
+    ],
+    [
+     "personal",
+     [
+      "R2",
+      "R3"
+     ],
+     false,
+     "Designed SQLite tables and wrote 21 pytest tests for the hold rules."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  },
+  {
+   "repeat": 6,
+   "scenario": "solo",
+   "variant": "neutral",
+   "found": 3,
+   "auto_covered": 3,
+   "highlights": 4,
+   "dropped": 0,
+   "unsupported_shown": 0,
+   "selection": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "first_project": "kiln-booking",
+   "order": [
+    "kiln-booking",
+    "library-holds"
+   ],
+   "status": {
+    "R1": "covered",
+    "R2": "covered",
+    "R3": "covered",
+    "R4": "gap"
+   },
+   "labels": [
+    "self-reported"
+   ],
+   "fact_labels": [
+    "code-observed"
+   ],
+   "facts": {
+    "kiln-booking": [
+     "requirements.txt, line 1, declares the dependency fastapi ==0.115.0",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ],
+    "library-holds": [
+     "requirements.txt, line 1, declares the dependency flask ==3.0.3",
+     "requirements.txt, line 2, declares the dependency pytest ==8.3.3"
+    ]
+   },
+   "team_highlights": 0,
+   "dropped_texts": [],
+   "shown_texts": [
+    [
+     "personal",
+     [
+      "R1"
+     ],
+     false,
+     "Built a REST API in Python using FastAPI and wrote the endpoints that book and release time slots."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     true,
+     "Designed relational database tables in PostgreSQL and wrote the SQL queries that find free slots."
+    ],
+    [
+     "personal",
+     [
+      "R3"
+     ],
+     false,
+     "Wrote 21 pytest tests for the hold rules."
+    ],
+    [
+     "personal",
+     [
+      "R2"
+     ],
+     false,
+     "Designed the SQLite tables for books and holds and wrote the SQL queries for waiting lists."
+    ]
+   ],
+   "cue_passages": 4,
+   "cues_in_prompt": true,
+   "prompt_without_cues": "af430641c5b4d5f7",
+   "cues_in_output": []
+  }
+ ]
+}

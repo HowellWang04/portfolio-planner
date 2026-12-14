@@ -1,0 +1,14 @@
+Lumen Learning Tools (fictional): Frontend Engineering Intern
+
+We make reading tools for middle schools.
+
+You have
+- Experience building user interfaces with React and TypeScript.
+- Knowledge of web accessibility, such as keyboard access and color contrast.
+- Experience testing a design with real users.
+
+A plus
+- Experience with GraphQL.
+- Experience with design systems in Figma.
+
+This internship is on site in Madison for 10 weeks.

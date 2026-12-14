@@ -1,0 +1,176 @@
+# Starting pipeline for the final project. See requirements.md, T5 and T6.
+#
+# - The `lint` and `test` stages must each have at least one job that runs
+#   real checks: a linter (and a type check if your language has one), and
+#   unit tests with the model mocked.
+# - The jobs below are for the course stack: a Python backend in backend/
+#   and a TypeScript frontend in frontend/. Each job starts only when its
+#   files exist, so the pipeline passes before you have written any code.
+#   Adjust the paths to your layout. If you use a different stack, replace
+#   these jobs with jobs for your tools, and keep the stage names.
+# - Keep the SAST and secret-detection templates. Do not remove, skip or
+#   weaken any check (for example with `allow_failure` or `|| true`).
+# - Add a deploy job from main (T6), or, for an approved local-run
+#   application, a smoke-test job.
+
+stages:
+  - lint
+  - test
+  - secret-detection
+  - build
+  - deploy
+
+variables:
+  SECRET_DETECTION_ENABLED: 'true'
+
+include:
+  - template: Security/SAST.gitlab-ci.yml
+  - template: Security/Secret-Detection.gitlab-ci.yml
+
+sast:
+  stage: test
+
+secret_detection:
+  stage: secret-detection
+
+# --- lint ------------------------------------------------------------------
+
+python-lint:
+  stage: lint
+  image: python:3.12-slim
+  rules:
+    - exists:
+        - backend/**/*.py
+  script:
+    - pip install --quiet ruff
+    - ruff check backend
+
+typescript-typecheck:
+  stage: lint
+  image: node:20
+  rules:
+    - exists:
+        - frontend/package.json
+  script:
+    - cd frontend
+    - npm ci || npm install
+    # The root tsconfig only lists project references, so `tsc --noEmit` would check no
+    # files. `tsc -b` checks the app and its config through those references.
+    - npm run typecheck
+    - npm run lint
+
+# --- test ------------------------------------------------------------------
+
+backend-tests:
+  stage: test
+  image: python:3.12-slim
+  rules:
+    - exists:
+        - backend/tests/**/*.py
+  services:
+    # The tests of the tables run on MySQL here (backend/tests/test_database.py), because its
+    # column types differ from SQLite's. mirror.gcr.io: see build-images.
+    - name: mirror.gcr.io/library/mysql:8.4
+      alias: mysql
+    # The tests of the passage index run on Chroma here (backend/tests/test_index.py), because
+    # the scope of a search is Chroma's own filter. The version of docker-compose.yml.
+    - name: mirror.gcr.io/chromadb/chroma:1.5.9
+      alias: chroma
+  variables:
+    # Your tests must mock the model, so they need no credentials.
+    MODEL_PROVIDER: mock
+    # The database exists only for this job and holds nothing, so it has no password.
+    MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+    MYSQL_DATABASE: portfolio_test
+    TEST_DATABASE_URL: mysql+pymysql://root@mysql/portfolio_test
+    TEST_CHROMA_HOST: chroma
+  script:
+    - cd backend
+    - if [ -f requirements.txt ]; then pip install --quiet -r requirements.txt; else pip install --quiet -e .; fi
+    - pip install --quiet pytest
+    - pytest -q
+
+frontend-tests:
+  stage: test
+  image: node:20
+  rules:
+    - exists:
+        - frontend/package.json
+  script:
+    - cd frontend
+    - npm ci || npm install
+    # Runs against the in-browser demo data: no backend, model or credentials.
+    - npm test
+
+# --- build and deploy (main only) ---------------------------------------------
+#
+# The pattern of the P3 deployment guide: build the images, push them to this project's
+# container registry, then sign in to Google Cloud with a short-lived ID token (Workload
+# Identity Federation, no stored secret) and restart the stack on the VM.
+
+build-images:
+  stage: build
+  # mirror.gcr.io is Google's mirror of Docker Hub. The course runner is shared, and Docker Hub
+  # limits anonymous pulls per IP address.
+  image: mirror.gcr.io/library/docker:27.5-cli
+  services:
+    - name: mirror.gcr.io/library/docker:27.5-dind
+      alias: docker
+      command: ["--registry-mirror=https://mirror.gcr.io"]
+  variables:
+    DOCKER_HOST: "tcp://docker:2375"
+    DOCKER_TLS_CERTDIR: ""
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login "$CI_REGISTRY" -u "$CI_REGISTRY_USER" --password-stdin
+    - docker build -t "$CI_REGISTRY_IMAGE/backend:$CI_COMMIT_SHORT_SHA" backend
+    - docker push "$CI_REGISTRY_IMAGE/backend:$CI_COMMIT_SHORT_SHA"
+    # http: every screen uses the backend, behind the sign-in page. The site is plain http, so
+    # the VM's .env needs SESSION_COOKIE_SECURE=false, or the browser drops the session cookie.
+    - docker build --build-arg VITE_API_MODE=http -t "$CI_REGISTRY_IMAGE/web:$CI_COMMIT_SHORT_SHA" frontend
+    - docker push "$CI_REGISTRY_IMAGE/web:$CI_COMMIT_SHORT_SHA"
+
+deploy:
+  stage: deploy
+  image: gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
+  # One deployment at a time. Two merges in the same minute once ran two of these jobs on the VM
+  # together: both recreated the backend container, both failed, and the site answered 502.
+  resource_group: production
+  # GitLab then lists every deployment with its commit (Operate > Environments), and where
+  # "Prevent outdated deployment jobs" is on it stops a deploy job that starts after a newer
+  # one. A retry by hand of an old deploy job is still allowed, and it puts the old images
+  # back: retry only the deploy job of the newest pipeline on main.
+  environment: production
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  needs:
+    - build-images
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://git.doit.wisc.edu
+  variables:
+    # None of these is a secret. Google Cloud accepts the ID token only from this repository's
+    # protected main branch.
+    CLOUDSDK_CORE_PROJECT: your-gcp-project-id
+    WIF_PROVIDER: projects/YOUR_PROJECT_NUMBER/locations/global/workloadIdentityPools/gitlab/providers/gitlab-laysam
+    DEPLOY_SA: gitlab-deployer@your-gcp-project-id.iam.gserviceaccount.com
+    VM_NAME: portfolio-planner
+    VM_ZONE: us-central1-a
+  before_script:
+    - echo "$GITLAB_OIDC_TOKEN" > .oidc_token
+    - gcloud iam workload-identity-pools create-cred-config "$WIF_PROVIDER" --service-account="$DEPLOY_SA" --credential-source-file=.oidc_token --output-file=.gcp_creds.json
+    - gcloud auth login --cred-file=.gcp_creds.json
+  script:
+    - gcloud compute scp docker-compose.prod.yml "$VM_NAME":docker-compose.yml --zone "$VM_ZONE" --tunnel-through-iap --quiet
+    # The registry password is the job's own token. It reaches the VM on standard input, is used
+    # for one pull and is removed again. The last command fails the job if the new stack does not
+    # answer.
+    - >
+      echo "$CI_REGISTRY_PASSWORD" | gcloud compute ssh "$VM_NAME" --zone "$VM_ZONE" --tunnel-through-iap --quiet --command "
+      sudo mv docker-compose.yml /srv/app/ &&
+      sudo docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin &&
+      sudo CI_REGISTRY_IMAGE=$CI_REGISTRY_IMAGE IMAGE_TAG=$CI_COMMIT_SHORT_SHA sh -c 'cd /srv/app && docker compose pull && docker compose up -d --remove-orphans' &&
+      sudo docker logout $CI_REGISTRY &&
+      sudo docker image prune -af &&
+      curl --fail --silent --show-error --retry 10 --retry-delay 3 --retry-connrefused http://localhost/api/health"

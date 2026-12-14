@@ -1,0 +1,10 @@
+Harbor Lights Transit (fictional) is looking for a data analyst intern for spring
+2027. Our small team publishes weekly numbers about ferry delays.
+
+The intern will clean messy CSV files with Python and write SQL queries against our
+ridership tables. You should be able to make clear charts and explain them to people
+who do not work with data. We also ask you to check your own results, for example by
+comparing a model with a simple baseline. Experience with Tableau is a plus. You must
+be enrolled in a degree program during the internship.
+
+We offer a transit pass and free ferry rides.

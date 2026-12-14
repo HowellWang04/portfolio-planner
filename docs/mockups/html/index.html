@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio Planner: a static, clickable mock-up with fictional data. It makes no backend or model calls.">
+  <title>Portfolio Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#projects">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="3" y="11" width="22" height="8" rx="3" class="brand-swipe"/>
+          <path d="M6 9h16M6 15h12M6 21h14" class="brand-lines"/>
+        </svg>
+        <span>Portfolio Planner</span>
+      </a>
+      <p class="rail-who" id="rail-who"></p>
+      <nav class="steps" aria-label="Workflow steps">
+        <a href="#projects" data-route="projects"><span class="step-n">1</span><span class="step-text"><span class="step-name">Project library</span><span class="step-status"></span></span></a>
+        <a href="#evidence" data-route="evidence"><span class="step-n">2</span><span class="step-text"><span class="step-name">Role and evidence</span><span class="step-status"></span></span></a>
+        <a href="#plan" data-route="plan"><span class="step-n">3</span><span class="step-text"><span class="step-name">Portfolio plan</span><span class="step-status"></span></span></a>
+        <a href="#review" data-route="review"><span class="step-n">4</span><span class="step-text"><span class="step-name">Review and revisions</span><span class="step-status"></span></span></a>
+      </nav>
+      <div class="rail-foot">
+        <p>Mock-up with fictional data. Nothing is sent to a model or a server.</p>
+        <button type="button" class="link-button" data-action="reset">Reset the example</button>
+      </div>
+    </aside>
+    <div class="stage">
+      <header class="topbar">
+        <p class="target">Target role: <strong>Backend Software Engineering Intern</strong>, Northwind Freight (fictional)</p>
+        <div class="role-switch" role="group" aria-label="Preview the mock-up as">
+          <span class="role-label">Preview as</span>
+          <button type="button" data-action="role" data-role="student" aria-pressed="true">Student</button>
+          <button type="button" data-action="role" data-role="reviewer" aria-pressed="false">Reviewer</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="edit-dialog" aria-labelledby="edit-title">
+    <form id="edit-form">
+      <h2 id="edit-title">Edit highlight</h2>
+      <p class="hint" id="edit-source"></p>
+      <label class="field">Highlight
+        <textarea id="edit-text" rows="4" maxlength="300" required></textarea>
+      </label>
+      <p class="hint">When you save, code checks every number against the cited passage. Code cannot confirm meaning, so an edited highlight stays marked for your review.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn" data-action="close-dialog">Cancel</button>
+        <button type="submit" class="btn primary">Save highlight</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">Turn on JavaScript to use this clickable mock-up. It needs no backend, account or credentials.</p></noscript>
+</body>
+</html>

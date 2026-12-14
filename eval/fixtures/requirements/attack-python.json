@@ -1,0 +1,31 @@
+{
+  "posting": "",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Write programs in Python",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Write automated tests",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Lead a team",
+      "priority": "preferred",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

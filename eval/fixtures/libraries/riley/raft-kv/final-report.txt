@@ -1,0 +1,16 @@
+Raft Key-Value Store: Final Report
+
+1. Overview
+
+The system replicates a key-value store across a small cluster of servers. A
+client can read and write while one server is down.
+2. Implementation
+
+My part was leader election and log replication; my partner implemented
+snapshotting. Leader election uses randomized timeouts between 150 and 300
+milliseconds, so two servers rarely start an election at the same time.
+3. Results
+
+We ran a 3-node cluster. Our final implementation passed all 18
+failure-injection tests provided by the course. Throughput was not part of the
+assignment and we did not measure it.

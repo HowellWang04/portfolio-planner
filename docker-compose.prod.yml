@@ -1,0 +1,93 @@
+# What the server runs: the images that CI built from main, never a build from source.
+# The deploy job in .gitlab-ci.yml copies this file to /srv/app/docker-compose.yml on the VM and
+# sets CI_REGISTRY_IMAGE and IMAGE_TAG. The settings are in /srv/app/.env, which is typed on the
+# VM once and never passes through Git or CI.
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: portfolio
+      MYSQL_USER: portfolio
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in /srv/app/.env}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      # Stays on the VM's disk when a deployment replaces the containers.
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      # Fails while MySQL is still creating the database, because it does not listen on the
+      # network until it has finished.
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 30s
+
+  chroma:
+    # The passage index. The same version as chromadb-client in backend/requirements.txt.
+    # It has no sign-in of its own: only the backend and the worker can reach it, because no
+    # port is published.
+    image: chromadb/chroma:1.5.9
+    restart: unless-stopped
+    volumes:
+      # Stays on the VM's disk when a deployment replaces the containers.
+      - chroma-data:/data
+
+  backend:
+    image: ${CI_REGISTRY_IMAGE}/backend:${IMAGE_TAG}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: "3306"
+      CHROMA_HOST: chroma
+      CHROMA_PORT: "8000"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      # Started, not ready: the backend connects to Chroma on first use and again after a failure.
+      chroma:
+        condition: service_started
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+
+  worker:
+    # The backend's image with another command: it splits and embeds the uploaded files and puts
+    # their passages into Chroma (backend/app/worker.py). Run one.
+    image: ${CI_REGISTRY_IMAGE}/backend:${IMAGE_TAG}
+    command: ["python", "-m", "app.worker"]
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: "3306"
+      CHROMA_HOST: chroma
+      CHROMA_PORT: "8000"
+    depends_on:
+      # The backend creates the tables when it starts.
+      backend:
+        condition: service_healthy
+      chroma:
+        condition: service_started
+
+  web:
+    image: ${CI_REGISTRY_IMAGE}/web:${IMAGE_TAG}
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  mysql-data:
+  chroma-data:

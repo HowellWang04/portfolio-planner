@@ -1,0 +1,107 @@
+{
+  "student_id": "avery",
+  "note": "Synthetic. Second holdout, written after the review and retrieval changes were frozen. Do not tune on it.",
+  "projects": [
+    {
+      "project_id": "clinic-queue",
+      "name": "Clinic Queue",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {
+          "contribution_id": "cq-estimate",
+          "text": "Waiting-time estimate",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "cq-events",
+          "text": "Consumer for check-in events",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "cq-talks",
+          "text": "Conversations with nurses",
+          "mark": "shared"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "clinic-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "clinic-queue/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "bird-calls",
+      "name": "Bird Calls",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "bird-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "bird-calls/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "budget-sheets",
+      "name": "Budget Sheets",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "budget-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "budget-sheets/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "transit-lab",
+      "name": "Transit Lab",
+      "is_team": true,
+      "team_size": 2,
+      "contributions": [
+        {
+          "contribution_id": "tl-ranking",
+          "text": "Ranking query",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "tl-index",
+          "text": "Index for the ranking query",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "tl-maps",
+          "text": "Maps",
+          "mark": "unmarked"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "transit-notes",
+          "kind": "notes",
+          "path": "notes.md",
+          "file": "transit-lab/notes.md"
+        }
+      ]
+    },
+    {
+      "project_id": "poster-archive",
+      "name": "Poster Archive",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "poster-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "poster-archive/README.md"
+        }
+      ]
+    }
+  ]
+}

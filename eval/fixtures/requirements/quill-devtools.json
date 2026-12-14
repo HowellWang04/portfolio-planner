@@ -1,0 +1,39 @@
+{
+  "posting": "quill-devtools",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Programming experience in Java",
+      "priority": "required",
+      "posting_quote": "Programming experience in Java",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Write a parser or type checker",
+      "priority": "required",
+      "posting_quote": "Experience writing a parser or type checker",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Write unit tests",
+      "priority": "required",
+      "posting_quote": "Habit of writing unit tests",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Contribute to open source projects",
+      "priority": "preferred",
+      "posting_quote": "Contributions to open source projects",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

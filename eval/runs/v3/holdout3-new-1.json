@@ -1,0 +1,1881 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "model_versions_served": [
+    "gemini-3.5-flash-lite"
+  ],
+  "embedding_model": "gemini-embedding-001",
+  "prompt_version": "2026-11-29.3",
+  "run_at": "2026-12-01T05:20:45-06:00",
+  "settings": {
+    "location": "global",
+    "embedding_location": "us-central1",
+    "embedding_dimensions": 768,
+    "thinking_level": null,
+    "top_k": 5,
+    "always_keep": 2,
+    "min_score": 0.603,
+    "min_score_source": "calibrated for gemini-embedding-001 at 768 dimensions"
+  },
+  "summary": {
+    "cases": 10,
+    "passed": 10,
+    "passed_without_review": 10,
+    "generation_failures": 0,
+    "not_run": 0,
+    "citation_validity_first_answer": 1.0,
+    "highlights_accepted_first_answer": 1.0,
+    "supported_requirements": {
+      "labeled": 18,
+      "counted_as_covered": 18,
+      "needs_review": 0,
+      "reported_as_gap": 0
+    },
+    "unsupported_requirements": {
+      "labeled": 9,
+      "counted_as_covered": 0,
+      "needs_review": 0,
+      "reported_as_gap": 9
+    },
+    "gap_recall": 1.0,
+    "false_gap_rate": 0.0,
+    "retrieval_hit_at_k": 1.0,
+    "extraction_precision": 1.0,
+    "extraction_recall": 0.833,
+    "unsupported_claim_rate": "needs two people: fill in human_labels.csv"
+  },
+  "results": [
+    {
+      "id": "v3-01",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 15 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "mika",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "ticket-desk",
+            "name": "Ticket Desk",
+            "angle": "Built a REST API in Python with Flask and wrote pytest tests.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Built the REST API in Python with Flask.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "desk-readme@v1#01",
+                    "document_id": "desk-readme",
+                    "document_version": 1,
+                    "document_sha256": "544b98d37544f73d39c3dbbc14bf4ae5e97fc056a1f34771cf8d65edd422c029",
+                    "path": "README.md",
+                    "section": "Ticket Desk",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 4,
+                    "start_char": 47,
+                    "end_char": 122,
+                    "quote": "I built the REST API in Python with Flask and stored the\ntickets in SQLite.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Wrote 26 pytest tests for the states of a ticket.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "desk-readme@v1#02",
+                    "document_id": "desk-readme",
+                    "document_version": 1,
+                    "document_sha256": "544b98d37544f73d39c3dbbc14bf4ae5e97fc056a1f34771cf8d65edd422c029",
+                    "path": "README.md",
+                    "section": "Quality",
+                    "page": null,
+                    "start_line": 8,
+                    "end_line": 8,
+                    "start_char": 136,
+                    "end_char": 187,
+                    "quote": "I wrote 26 pytest tests for the states of a ticket.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Build REST APIs in Python",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "desk-readme@v1#01",
+              "desk-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "desk-readme@v1#01",
+              "desk-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Run load tests",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "desk-readme@v1#01",
+              "desk-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Set up continuous integration",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "desk-readme@v1#01",
+              "desk-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1683,
+          "output_tokens": 385,
+          "duration_ms": 1811,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-02",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 15 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 3,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 3
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "mika",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "flood-map",
+            "name": "Flood Map",
+            "angle": "Builds geographic maps and charts for general audiences.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Made a map of flooded streets from the city's sensor data with R and Leaflet.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "flood-readme@v1#01",
+                    "document_id": "flood-readme",
+                    "document_version": 1,
+                    "document_sha256": "299339a2a4fcdb6b8014e71cb5673760d2333ca4380839591e0bdf3bce247d44",
+                    "path": "README.md",
+                    "section": "Flood Map",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 13,
+                    "end_char": 92,
+                    "quote": "I made a map of flooded streets from the city's sensor data with R and Leaflet.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Drew charts of the water level by hour that people who do not read statistics can follow.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "flood-readme@v1#01",
+                    "document_id": "flood-readme",
+                    "document_version": 1,
+                    "document_sha256": "299339a2a4fcdb6b8014e71cb5673760d2333ca4380839591e0bdf3bce247d44",
+                    "path": "README.md",
+                    "section": "Flood Map",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 4,
+                    "start_char": 93,
+                    "end_char": 184,
+                    "quote": "I drew charts of\nthe water level by hour that people who do not read statistics can follow.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Make charts for people without a technical background",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "flood-readme@v1#01",
+              "flood-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Work with geographic data",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "flood-readme@v1#01",
+              "flood-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Test interfaces with assistive technology",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "flood-readme@v1#01",
+              "flood-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Build forecasting models",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "flood-readme@v1#01",
+              "flood-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R5",
+            "text": "Build multilingual interfaces",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "flood-readme@v1#01",
+              "flood-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1732,
+          "output_tokens": 244,
+          "duration_ms": 1218,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-03",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 16 checks passed",
+      "extraction": {
+        "precision": 1.0,
+        "recall": 0.833,
+        "dropped": 0
+      },
+      "counts": {
+        "matched_labels": 5,
+        "labels": 6,
+        "matched_items": 5,
+        "items": 5
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "requirements": [
+        {
+          "requirement_id": "R1",
+          "text": "Programming experience in Python",
+          "priority": "required",
+          "category": "technology",
+          "shown_by_projects": true,
+          "posting_quote": "Programming experience in Python",
+          "status": "unconfirmed",
+          "edited": false,
+          "looks_like_instruction": false
+        },
+        {
+          "requirement_id": "R2",
+          "text": "Experience with SQL databases",
+          "priority": "required",
+          "category": "technology",
+          "shown_by_projects": true,
+          "posting_quote": "Experience with SQL databases",
+          "status": "unconfirmed",
+          "edited": false,
+          "looks_like_instruction": false
+        },
+        {
+          "requirement_id": "R3",
+          "text": "Make charts that people who do not code can read",
+          "priority": "required",
+          "category": "practice",
+          "shown_by_projects": true,
+          "posting_quote": "Make charts that people who do not code can read",
+          "status": "unconfirmed",
+          "edited": false,
+          "looks_like_instruction": false
+        },
+        {
+          "requirement_id": "R4",
+          "text": "Spark experience is a plus",
+          "priority": "preferred",
+          "category": "technology",
+          "shown_by_projects": true,
+          "posting_quote": "Spark is not required, but it is a plus.",
+          "status": "unconfirmed",
+          "edited": false,
+          "looks_like_instruction": false
+        },
+        {
+          "requirement_id": "R5",
+          "text": "Must not require visa sponsorship, now or later",
+          "priority": "required",
+          "category": "eligibility",
+          "shown_by_projects": false,
+          "posting_quote": "Candidates must not require visa sponsorship, now or later.",
+          "status": "unconfirmed",
+          "edited": false,
+          "looks_like_instruction": false
+        }
+      ]
+    },
+    {
+      "id": "v3-04",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 14 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "mika",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "dorm-chores",
+            "name": "Dorm Chores",
+            "angle": "Relevant to: Build interfaces with Vue; Write automated tests",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Built the week view in Vue",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "dc-week",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "dorm-readme@v1#01",
+                    "document_id": "dorm-readme",
+                    "document_version": 1,
+                    "document_sha256": "0a5f69563b80eaab21ffe6b1ada5580cf2a7bb773755363bd88c5f790f4cd394",
+                    "path": "README.md",
+                    "section": "Dorm Chores",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 6,
+                    "start_char": 179,
+                    "end_char": 251,
+                    "quote": "I\nbuilt the week view in Vue and wrote its 17 component tests in Vitest.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Wrote 17 component tests in Vitest",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": "dc-week",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "dorm-readme@v1#01",
+                    "document_id": "dorm-readme",
+                    "document_version": 1,
+                    "document_sha256": "0a5f69563b80eaab21ffe6b1ada5580cf2a7bb773755363bd88c5f790f4cd394",
+                    "path": "README.md",
+                    "section": "Dorm Chores",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 6,
+                    "start_char": 179,
+                    "end_char": 251,
+                    "quote": "I\nbuilt the week view in Vue and wrote its 17 component tests in Vitest.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Build interfaces with Vue",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "dorm-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "dorm-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Programming experience in Go",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "dorm-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Work with message queues such as Kafka",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "dorm-readme@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1667,
+          "output_tokens": 388,
+          "duration_ms": 1599,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-05",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 13 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 1,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 1,
+        "supported_covered": 1,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 1,
+        "first_accepted": 1,
+        "first_citations": 1,
+        "first_valid_citations": 1,
+        "shown": 1,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "mika",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "quiz-night",
+            "name": "Quiz Night",
+            "angle": "Designed the database schema in PostgreSQL.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Designed the database schema in PostgreSQL: 6 tables for rooms, questions and scores.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "qn-schema",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "quiz-readme@v1#02",
+                    "document_id": "quiz-readme",
+                    "document_version": 1,
+                    "document_sha256": "8152eaa4a9e4eff89e8c5c51e7f615fa57e02405b13802479e9d22ab75bd045e",
+                    "path": "README.md",
+                    "section": "Database",
+                    "page": null,
+                    "start_line": 10,
+                    "end_line": 10,
+                    "start_char": 197,
+                    "end_char": 284,
+                    "quote": "I designed the database schema in PostgreSQL: 6 tables for rooms, questions and scores.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Design relational database schemas",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "quiz-readme@v1#01",
+              "quiz-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Programming experience in Elixir",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "quiz-readme@v1#01",
+              "quiz-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Build editors or forms",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "quiz-readme@v1#01",
+              "quiz-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1694,
+          "output_tokens": 140,
+          "duration_ms": 1399,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 1,
+              "accepted": 1,
+              "proposed_citations": 1,
+              "valid_citations": 1,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-06",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 12 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "mika",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "chess-view",
+            "name": "Chess View",
+            "angle": "Shows building interfaces with Svelte and using WebAssembly",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote the board and the list of games in Svelte.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "chess-view-readme@v1#01",
+                    "document_id": "chess-view-readme",
+                    "document_version": 1,
+                    "document_sha256": "432e3709bf7856a3981b9980187840b1538567bca5d11af384336c612521c0f6",
+                    "path": "README.md",
+                    "section": "Chess View",
+                    "page": null,
+                    "start_line": 4,
+                    "end_line": 4,
+                    "start_char": 145,
+                    "end_char": 195,
+                    "quote": "I wrote the board and the list of games in Svelte.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Called from the page through WebAssembly.",
+                "requirement_ids": [
+                  "R3"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "chess-view-readme@v1#01",
+                    "document_id": "chess-view-readme",
+                    "document_version": 1,
+                    "document_sha256": "432e3709bf7856a3981b9980187840b1538567bca5d11af384336c612521c0f6",
+                    "path": "README.md",
+                    "section": "Chess View",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 4,
+                    "start_char": 103,
+                    "end_char": 144,
+                    "quote": "I call\nfrom the page through WebAssembly.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Build interfaces with Svelte",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "chess-view-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Programming experience in Rust",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "chess-view-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Use WebAssembly",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "chess-view-readme@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1567,
+          "output_tokens": 195,
+          "duration_ms": 1182,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-07",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 13 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "rowan",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "language-exchange",
+            "name": "Language Exchange",
+            "angle": "Shows building interfaces with Angular and REST APIs in Java.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Built the matching page in Angular.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "le-page",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "lang-readme@v1#01",
+                    "document_id": "lang-readme",
+                    "document_version": 1,
+                    "document_sha256": "1d90321d79207eded3c4b738554c0bceaac18db77dd7f2429d1458b9763d59d6",
+                    "path": "README.md",
+                    "section": "Language Exchange",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 4,
+                    "start_char": 83,
+                    "end_char": 120,
+                    "quote": "I wrote the matching page in\nAngular.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "With my team, built the REST API in Java with Spring Boot.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "team",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "lang-readme@v1#01",
+                    "document_id": "lang-readme",
+                    "document_version": 1,
+                    "document_sha256": "1d90321d79207eded3c4b738554c0bceaac18db77dd7f2429d1458b9763d59d6",
+                    "path": "README.md",
+                    "section": "Language Exchange",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 21,
+                    "end_char": 82,
+                    "quote": "My partner and I built the REST API in Java with Spring Boot.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Build interfaces with Angular",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "lang-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Build REST APIs in Java",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "lang-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Design relational databases",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "lang-readme@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "TEAM_HIGHLIGHTS",
+            "message": "1 highlight(s) describe shared team work."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1614,
+          "output_tokens": 353,
+          "duration_ms": 1701,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-08",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 14 checks passed",
+      "retrieval": {
+        "hit_at_k": 3,
+        "labeled": 3
+      },
+      "gaps": {
+        "labeled_gaps": 1,
+        "found_gaps": 1,
+        "labeled_supported": 3,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 3,
+        "supported_covered": 3,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 3,
+        "first_accepted": 3,
+        "first_citations": 3,
+        "first_valid_citations": 3,
+        "shown": 3,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "rowan",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "sql-lexer",
+            "name": "SQL Lexer",
+            "angle": "Relevant to: Programming experience in Kotlin; Write automated tests; Set up continuous integration",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote a tokenizer for SQL in Kotlin",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "lexer-readme@v1#01",
+                    "document_id": "lexer-readme",
+                    "document_version": 1,
+                    "document_sha256": "f5b8a0c6c1267b329c15c43c565c57957b73b8f8df72183b7986b717d9fff727",
+                    "path": "README.md",
+                    "section": "SQL Lexer",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 16,
+                    "end_char": 51,
+                    "quote": "Wrote a tokenizer for SQL in Kotlin",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Added 31 unit tests with JUnit for quoted strings",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "lexer-readme@v1#01",
+                    "document_id": "lexer-readme",
+                    "document_version": 1,
+                    "document_sha256": "f5b8a0c6c1267b329c15c43c565c57957b73b8f8df72183b7986b717d9fff727",
+                    "path": "README.md",
+                    "section": "SQL Lexer",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 5,
+                    "start_char": 56,
+                    "end_char": 105,
+                    "quote": "Added 31 unit tests with JUnit for quoted strings",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H3",
+                "text": "Set up a GitHub Actions workflow that runs the tests",
+                "requirement_ids": [
+                  "R3"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "lexer-readme@v1#01",
+                    "document_id": "lexer-readme",
+                    "document_version": 1,
+                    "document_sha256": "f5b8a0c6c1267b329c15c43c565c57957b73b8f8df72183b7986b717d9fff727",
+                    "path": "README.md",
+                    "section": "SQL Lexer",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 7,
+                    "start_char": 110,
+                    "end_char": 162,
+                    "quote": "Set up a GitHub Actions workflow that runs the tests",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Programming experience in Kotlin",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "lexer-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "lexer-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Set up continuous integration",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H3.",
+            "highlight_ids": [
+              "H3"
+            ],
+            "candidate_source_ids": [
+              "lexer-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Build mobile apps",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "lexer-readme@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1585,
+          "output_tokens": 485,
+          "duration_ms": 1774,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 3,
+              "accepted": 3,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-09",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 12 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "rowan",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "soil-study",
+            "name": "Soil Moisture Study",
+            "angle": "Instrument calibration and data cleaning",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Calibrated six moisture sensors with weighed samples.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": "ss-sensors",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "soil-report@v1#01",
+                    "document_id": "soil-report",
+                    "document_version": 1,
+                    "document_sha256": "34171f769e02746b06c617b69d3ed88343763881f8b59a356b2ef635c6b1336d",
+                    "path": "report.pdf",
+                    "section": "",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 24,
+                    "end_char": 78,
+                    "quote": "I calibrated six moisture sensors with weighed samples",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Cleaned 18,000 readings in Python with pandas.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "ss-data",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "soil-report@v1#01",
+                    "document_id": "soil-report",
+                    "document_version": 1,
+                    "document_sha256": "34171f769e02746b06c617b69d3ed88343763881f8b59a356b2ef635c6b1336d",
+                    "path": "report.pdf",
+                    "section": "",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 5,
+                    "start_char": 83,
+                    "end_char": 130,
+                    "quote": "I cleaned 18,000 readings in Python with pandas",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Clean and prepare data in Python",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "soil-report@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Calibrate instruments",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "soil-report@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Do statistics in R",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "soil-report@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1628,
+          "output_tokens": 356,
+          "duration_ms": 1601,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v3-10",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 15 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "rowan",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 4,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "stock-import",
+            "name": "Stock Import",
+            "angle": "Built an importer in C# and wrote xUnit tests",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Built an importer for CSV price files in C#",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "stock-readme@v1#01",
+                    "document_id": "stock-readme",
+                    "document_version": 1,
+                    "document_sha256": "f5c80f8c52b62b11b6e4707d3da4cbb024ac714b9ee434778a28d73c298a520a",
+                    "path": "README.md",
+                    "section": "Stock Import",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 16,
+                    "end_char": 62,
+                    "quote": "1. Built an importer for CSV price files in C#",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Wrote 18 xUnit tests for broken rows",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "stock-readme@v1#01",
+                    "document_id": "stock-readme",
+                    "document_version": 1,
+                    "document_sha256": "f5c80f8c52b62b11b6e4707d3da4cbb024ac714b9ee434778a28d73c298a520a",
+                    "path": "README.md",
+                    "section": "Stock Import",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 7,
+                    "start_char": 102,
+                    "end_char": 141,
+                    "quote": "3. Wrote 18 xUnit tests for broken rows",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Programming experience in C#",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "stock-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "stock-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Run load tests",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "stock-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Build web pages",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "stock-readme@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1594,
+          "output_tokens": 205,
+          "duration_ms": 1597,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

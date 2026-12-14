@@ -1,0 +1,14 @@
+Pine Street Robotics (fictional): Embedded Software Intern
+
+You will help us test the controllers in our warehouse robots.
+
+We look for
+- Programming experience in C or C++.
+- Understanding of operating system concepts such as scheduling.
+- Comfort reading other people's code and giving feedback on it.
+- Experience finding bugs with a debugger.
+
+A bonus
+- Experience with a logic analyzer.
+
+You must be available 20 hours a week during the spring term.

@@ -1,0 +1,23 @@
+{
+  "posting": "",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Program microcontrollers",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Work with sensors",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "posting": "",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Carry out penetration tests",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Configure firewalls",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Respond to security incidents",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Prove programs correct with formal methods",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

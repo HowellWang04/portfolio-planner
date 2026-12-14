@@ -1,0 +1,31 @@
+{
+  "posting": "",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Write Python scripts",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Build image viewers for the web",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Monitor sites for customers",
+      "priority": "required",
+      "posting_quote": "",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

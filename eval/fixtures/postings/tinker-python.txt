@@ -1,0 +1,12 @@
+Tinker Tools (fictional): Python Developer Intern
+
+We make software for shared workshops.
+
+Requirements
+- Experience writing programs in Python.
+- Experience building a REST API.
+- Experience storing data with SQL.
+- Experience writing automated tests.
+
+Nice to have
+- Experience measuring and improving response time.

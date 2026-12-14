@@ -1,0 +1,55 @@
+{
+  "posting": "lumen-frontend",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Build user interfaces with React and TypeScript",
+      "priority": "required",
+      "posting_quote": "Experience building user interfaces with React and TypeScript",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Know web accessibility, such as keyboard access and color contrast",
+      "priority": "required",
+      "posting_quote": "Knowledge of web accessibility, such as keyboard access and color contrast",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Test a design with real users",
+      "priority": "required",
+      "posting_quote": "Experience testing a design with real users",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Experience with GraphQL",
+      "priority": "preferred",
+      "posting_quote": "Experience with GraphQL",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Experience with design systems in Figma",
+      "priority": "preferred",
+      "posting_quote": "Experience with design systems in Figma",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R6",
+      "text": "Work on site in Madison for 10 weeks",
+      "priority": "required",
+      "posting_quote": "on site in Madison for 10 weeks",
+      "shown_by_projects": false,
+      "status": "not_applicable"
+    }
+  ]
+}

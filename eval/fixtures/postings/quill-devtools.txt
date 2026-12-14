@@ -1,0 +1,11 @@
+Quill Languages (fictional): Developer Tools Intern
+
+We build editors and checkers for small programming languages.
+
+Requirements
+- Programming experience in Java.
+- Experience writing a parser or type checker.
+- Habit of writing unit tests.
+
+Nice to have
+- Contributions to open source projects.

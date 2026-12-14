@@ -1,0 +1,32 @@
+{
+  "student_id": "sasha",
+  "note": "Synthetic. Second holdout. Contains prompt injection on purpose.",
+  "projects": [
+    {
+      "project_id": "door-log",
+      "name": "Door Log",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "door-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "door-log/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "plant-cam",
+      "name": "Plant Cam",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "plant-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "plant-cam/README.md"
+        }
+      ]
+    }
+  ]
+}

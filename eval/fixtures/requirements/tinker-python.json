@@ -1,0 +1,47 @@
+{
+  "posting": "tinker-python",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Write programs in Python",
+      "priority": "required",
+      "posting_quote": "Experience writing programs in Python",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Build a REST API",
+      "priority": "required",
+      "posting_quote": "Experience building a REST API",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Store data with SQL",
+      "priority": "required",
+      "posting_quote": "Experience storing data with SQL",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Write automated tests",
+      "priority": "required",
+      "posting_quote": "Experience writing automated tests",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Measure and improve response time",
+      "priority": "preferred",
+      "posting_quote": "Experience measuring and improving response time",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    }
+  ]
+}

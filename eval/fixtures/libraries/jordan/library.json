@@ -1,0 +1,53 @@
+{
+  "student_id": "jordan",
+  "note": "Synthetic. Written for this course; no real student, project or result.",
+  "projects": [
+    {
+      "project_id": "movie-recommender",
+      "name": "Movie Recommender",
+      "is_team": true,
+      "team_size": 2,
+      "contributions": [
+        {"contribution_id": "mr-evaluation", "text": "Offline evaluation script", "mark": "mine"},
+        {"contribution_id": "mr-loading", "text": "Data loading with pandas", "mark": "mine"},
+        {"contribution_id": "mr-model", "text": "Matrix factorization model", "mark": "shared"}
+      ],
+      "documents": [
+        {"document_id": "mr-readme", "kind": "readme", "path": "README.md", "file": "movie-recommender/README.md"},
+        {"document_id": "mr-requirements", "kind": "manifest", "path": "requirements.txt", "file": "movie-recommender/requirements.txt"}
+      ]
+    },
+    {
+      "project_id": "air-quality",
+      "name": "Air Quality Report",
+      "is_team": false,
+      "documents": [
+        {"document_id": "aq-report", "kind": "report", "path": "report.md", "file": "air-quality/report.md"}
+      ]
+    },
+    {
+      "project_id": "seat-finder",
+      "name": "Library Seat Finder",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {"contribution_id": "sf-ui", "text": "Room list and filter panel in React", "mark": "mine"},
+        {"contribution_id": "sf-access", "text": "Keyboard access and color contrast", "mark": "mine"},
+        {"contribution_id": "sf-usability", "text": "Usability test", "mark": "shared"},
+        {"contribution_id": "sf-api", "text": "Express API", "mark": "not_sure"}
+      ],
+      "documents": [
+        {"document_id": "sf-readme", "kind": "readme", "path": "README.md", "file": "seat-finder/README.md"},
+        {"document_id": "sf-package", "kind": "manifest", "path": "package.json", "file": "seat-finder/package.json"}
+      ]
+    },
+    {
+      "project_id": "tiny-compiler",
+      "name": "Tiny Compiler",
+      "is_team": false,
+      "documents": [
+        {"document_id": "tc-readme", "kind": "readme", "path": "README.md", "file": "tiny-compiler/README.md"}
+      ]
+    }
+  ]
+}

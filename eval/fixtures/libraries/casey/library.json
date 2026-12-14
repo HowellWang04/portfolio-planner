@@ -1,0 +1,139 @@
+{
+  "student_id": "casey",
+  "note": "Synthetic. Thin documents, a version conflict and claim traps, written for evaluation.",
+  "projects": [
+    {
+      "project_id": "recipe-box",
+      "name": "Recipe Box",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "rb-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "recipe-box/README.md"
+        },
+        {
+          "document_id": "rb-package",
+          "kind": "manifest",
+          "path": "package.json",
+          "file": "recipe-box/package.json"
+        }
+      ]
+    },
+    {
+      "project_id": "inventory-service",
+      "name": "Inventory Service",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "is-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "inventory-service/README.md"
+        },
+        {
+          "document_id": "is-requirements",
+          "kind": "manifest",
+          "path": "requirements.txt",
+          "file": "inventory-service/requirements.txt"
+        },
+        {
+          "document_id": "is-pyproject",
+          "kind": "manifest",
+          "path": "pyproject.toml",
+          "file": "inventory-service/pyproject.toml"
+        }
+      ]
+    },
+    {
+      "project_id": "price-watcher",
+      "name": "Price Watcher",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "pw-statement",
+          "kind": "statement",
+          "path": "Project statement",
+          "file": "price-watcher/statement.md"
+        }
+      ]
+    },
+    {
+      "project_id": "link-shortener",
+      "name": "Link Shortener",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "ls-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "link-shortener/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "landing-page",
+      "name": "Club Landing Page",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "lp-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "landing-page/README.md"
+        },
+        {
+          "document_id": "lp-package",
+          "kind": "manifest",
+          "path": "package.json",
+          "file": "landing-page/package.json"
+        }
+      ]
+    },
+    {
+      "project_id": "campus-events",
+      "name": "Campus Events API",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "ce-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "campus-events/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "trail-log",
+      "name": "Trail Log",
+      "is_team": true,
+      "team_size": 3,
+      "contributions": [
+        {
+          "contribution_id": "tl-cache",
+          "text": "Offline cache",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "tl-tests",
+          "text": "Unit tests for the cache",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "tl-map",
+          "text": "Map screen",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "tl-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "trail-log/README.md"
+        }
+      ]
+    }
+  ]
+}

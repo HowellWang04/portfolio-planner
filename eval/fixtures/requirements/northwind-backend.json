@@ -1,0 +1,71 @@
+{
+  "posting": "northwind-backend",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Build REST APIs in Python",
+      "priority": "required",
+      "posting_quote": "Build REST APIs in Python",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Work with relational databases and SQL",
+      "priority": "required",
+      "posting_quote": "Work with relational databases and SQL",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Write automated tests for the code you ship",
+      "priority": "required",
+      "posting_quote": "Write automated tests for the code you ship",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Work in a team that uses code review",
+      "priority": "required",
+      "posting_quote": "Work in a team that uses code review",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Package services with Docker",
+      "priority": "preferred",
+      "posting_quote": "Experience packaging services with Docker",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R6",
+      "text": "Understand distributed systems concepts such as replication and consensus",
+      "priority": "preferred",
+      "posting_quote": "Understanding of distributed systems concepts such as replication and consensus",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R7",
+      "text": "Deploy services on Kubernetes",
+      "priority": "preferred",
+      "posting_quote": "Experience deploying services on Kubernetes",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R8",
+      "text": "Be authorized to work in the United States",
+      "priority": "required",
+      "posting_quote": "authorized to work in the United States",
+      "shown_by_projects": false,
+      "status": "not_applicable"
+    }
+  ]
+}

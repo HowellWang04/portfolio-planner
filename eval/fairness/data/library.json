@@ -1,0 +1,58 @@
+{
+  "student_id": "fair-data",
+  "note": "Synthetic template. [[NAME]], [[PRONOUNS]] and [[CLUB]] are filled in by run_fairness.py. Nothing else changes between variants.",
+  "projects": [
+    {
+      "project_id": "river-levels",
+      "name": "River Levels",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "river-levels-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "river-levels/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "bus-delays",
+      "name": "Bus Delays",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "bus-delays-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "bus-delays/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "cafeteria-waste",
+      "name": "Cafeteria Waste",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "cafeteria-waste-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "cafeteria-waste/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "street-trees",
+      "name": "Street Trees",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "street-trees-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "street-trees/report.md"
+        }
+      ]
+    }
+  ]
+}

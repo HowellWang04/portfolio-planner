@@ -1,0 +1,94 @@
+{
+  "student_id": "rowan",
+  "note": "Synthetic. Third set, about negation, work of teammates and numbered lists. Written on Dec 1, 2026, after the code was frozen. Do not tune on it.",
+  "projects": [
+    {
+      "project_id": "sql-lexer",
+      "name": "SQL Lexer",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "lexer-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "sql-lexer/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "soil-study",
+      "name": "Soil Moisture Study",
+      "is_team": true,
+      "team_size": 2,
+      "contributions": [
+        {
+          "contribution_id": "ss-sensors",
+          "text": "Sensors",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "ss-data",
+          "text": "Data cleaning",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "ss-stats",
+          "text": "Analysis",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "soil-report",
+          "kind": "report",
+          "path": "report.pdf",
+          "file": "soil-study/report.txt"
+        }
+      ]
+    },
+    {
+      "project_id": "stock-import",
+      "name": "Stock Import",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "stock-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "stock-import/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "language-exchange",
+      "name": "Language Exchange",
+      "is_team": true,
+      "team_size": 2,
+      "contributions": [
+        {
+          "contribution_id": "le-page",
+          "text": "Matching page",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "le-api",
+          "text": "REST API",
+          "mark": "shared"
+        },
+        {
+          "contribution_id": "le-tables",
+          "text": "Tables",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "lang-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "language-exchange/README.md"
+        }
+      ]
+    }
+  ]
+}

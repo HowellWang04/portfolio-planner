@@ -1,0 +1,12 @@
+Atlas Cartography (fictional): Platform Engineering Intern
+
+You will help the platform team keep our map services running.
+
+Requirements
+- Programming experience in Go.
+- Understanding of replication and consensus in distributed systems.
+- Experience operating services on Kubernetes.
+- Experience managing cloud infrastructure with Terraform.
+
+Nice to have
+- Experience taking part in an on-call rotation.

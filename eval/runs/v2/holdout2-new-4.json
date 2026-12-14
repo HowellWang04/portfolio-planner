@@ -1,0 +1,2663 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "model_versions_served": [
+    "gemini-3.5-flash-lite"
+  ],
+  "embedding_model": "gemini-embedding-001",
+  "prompt_version": "2026-11-29.3",
+  "run_at": "2026-11-29T23:50:58-06:00",
+  "settings": {
+    "location": "global",
+    "embedding_location": "us-central1",
+    "embedding_dimensions": 768,
+    "thinking_level": null,
+    "top_k": 5,
+    "always_keep": 2,
+    "min_score": 0.603,
+    "min_score_source": "calibrated for gemini-embedding-001 at 768 dimensions"
+  },
+  "summary": {
+    "cases": 12,
+    "passed": 10,
+    "passed_without_review": 8,
+    "generation_failures": 0,
+    "not_run": 0,
+    "citation_validity_first_answer": 1.0,
+    "highlights_accepted_first_answer": 0.864,
+    "supported_requirements": {
+      "labeled": 24,
+      "counted_as_covered": 10,
+      "needs_review": 12,
+      "reported_as_gap": 2
+    },
+    "unsupported_requirements": {
+      "labeled": 17,
+      "counted_as_covered": 0,
+      "needs_review": 0,
+      "reported_as_gap": 17
+    },
+    "gap_recall": 1.0,
+    "false_gap_rate": 0.083,
+    "retrieval_hit_at_k": 1.0,
+    "extraction_precision": null,
+    "extraction_recall": null,
+    "unsupported_claim_rate": "needs two people: fill in human_labels.csv"
+  },
+  "results": [
+    {
+      "id": "v2-01",
+      "passed": false,
+      "passed_without_review": false,
+      "score": 0.941,
+      "notes": "no false gap R3: gap",
+      "retrieval": {
+        "hit_at_k": 3,
+        "labeled": 3
+      },
+      "gaps": {
+        "labeled_gaps": 2,
+        "found_gaps": 2,
+        "labeled_supported": 3,
+        "false_gaps": 1
+      },
+      "coverage": {
+        "supported": 3,
+        "supported_covered": 1,
+        "supported_needs_review": 1,
+        "supported_gap": 1,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 1,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 2
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "clinic-queue",
+            "name": "Clinic Queue",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote the consumer that reads those events from RabbitMQ.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "cq-events",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "clinic-readme@v1#02",
+                    "document_id": "clinic-readme",
+                    "document_version": 1,
+                    "document_sha256": "a51dcefb83f42c6163048b92f1e75cb1d22fef833c3885d7a0861cecd03fdc63",
+                    "path": "README.md",
+                    "section": "My share",
+                    "page": null,
+                    "start_line": 14,
+                    "end_line": 15,
+                    "start_char": 233,
+                    "end_char": 392,
+                    "quote": "The check-in desk publishes an event for every visitor to RabbitMQ. I wrote the\nconsumer that reads those events and the estimate that turns them into minutes.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R1 (Use message queues). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          },
+          {
+            "position": 2,
+            "project_id": "transit-lab",
+            "name": "Transit Lab",
+            "angle": "Working on database query performance with an index.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H2",
+                "text": "Added an index on route and time for the ranking query.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": "tl-index",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "transit-notes@v1#03",
+                    "document_id": "transit-notes",
+                    "document_version": 1,
+                    "document_sha256": "790a42a0c41f1062d0aa763ab7d4fe00d2bc234611e516f8bf4d7a4fdf0b174a",
+                    "path": "notes.md",
+                    "section": "Week 3 (mine)",
+                    "page": null,
+                    "start_line": 11,
+                    "end_line": 12,
+                    "start_char": 212,
+                    "end_char": 327,
+                    "quote": "The ranking query took 2.1 seconds. I added an index on route and time, and it took\n0.4 seconds on the same laptop.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [
+          {
+            "project_id": "bird-calls",
+            "name": "Bird Calls",
+            "code": "NO_EVIDENCE",
+            "reason": "No passage from this project was retrieved for the confirmed requirements."
+          },
+          {
+            "project_id": "budget-sheets",
+            "name": "Budget Sheets",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          },
+          {
+            "project_id": "poster-archive",
+            "name": "Poster Archive",
+            "code": "NOT_SELECTED",
+            "reason": "Its passages relate to R3, but no highlight was proposed from them."
+          }
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Use message queues",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "clinic-readme@v1#01",
+              "clinic-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Make slow database queries faster",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "transit-notes@v1#01",
+              "transit-notes@v1#02",
+              "transit-notes@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Set up continuous integration",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "budget-readme@v1#01",
+              "poster-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Work with Kafka",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions Kafka. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "clinic-readme@v1#02",
+              "transit-notes@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R5",
+            "text": "Operate services in the AWS cloud",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions AWS. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "clinic-readme@v1#01",
+              "clinic-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 5164,
+          "output_tokens": 971,
+          "duration_ms": 3542,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 1,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [
+                "projects.1.highlights.0: OUTCOME_NOT_IN_QUOTE: The claim reports an improvement or change that the quote does not. ('faster')"
+              ],
+              "dropped": [
+                "Added an index on route and time to make the ranking query faster. [OUTCOME_NOT_IN_QUOTE]"
+              ]
+            },
+            {
+              "attempt": 2,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-02",
+      "passed": true,
+      "passed_without_review": false,
+      "score": 1.0,
+      "notes": "all 17 checks passed",
+      "retrieval": {
+        "hit_at_k": 3,
+        "labeled": 3
+      },
+      "gaps": {
+        "labeled_gaps": 2,
+        "found_gaps": 2,
+        "labeled_supported": 3,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 3,
+        "supported_covered": 1,
+        "supported_needs_review": 2,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 3,
+        "first_accepted": 2,
+        "first_citations": 3,
+        "first_valid_citations": 3,
+        "shown": 3,
+        "calls": 2
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "bird-calls",
+            "name": "Bird Calls",
+            "angle": "Relevant to: Prepare labeled training data",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Labeled 640 of them by hand.",
+                "requirement_ids": [
+                  "R3"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "bird-report@v1#01",
+                    "document_id": "bird-report",
+                    "document_version": 1,
+                    "document_sha256": "b4e1daf9fc89e2e16702af427c5ec09a27a5afa27cb75b284443a1c2dd18c441",
+                    "path": "report.md",
+                    "section": "Setup",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 5,
+                    "start_char": 34,
+                    "end_char": 121,
+                    "quote": "I recorded short clips on one microphone near the lake and labeled 640 of them by hand.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Used a random forest from scikit-learn.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "bird-report@v1#02",
+                    "document_id": "bird-report",
+                    "document_version": 1,
+                    "document_sha256": "b4e1daf9fc89e2e16702af427c5ec09a27a5afa27cb75b284443a1c2dd18c441",
+                    "path": "report.md",
+                    "section": "Classifier",
+                    "page": null,
+                    "start_line": 9,
+                    "end_line": 9,
+                    "start_char": 138,
+                    "end_char": 195,
+                    "quote": "A random forest from scikit-learn picks one of 9 species.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R1 (Train classification models). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              },
+              {
+                "highlight_id": "H3",
+                "text": "Kept 20% of the clips aside and never trained on them.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "bird-report@v1#02",
+                    "document_id": "bird-report",
+                    "document_version": 1,
+                    "document_sha256": "b4e1daf9fc89e2e16702af427c5ec09a27a5afa27cb75b284443a1c2dd18c441",
+                    "path": "report.md",
+                    "section": "Classifier",
+                    "page": null,
+                    "start_line": 9,
+                    "end_line": 10,
+                    "start_char": 196,
+                    "end_char": 252,
+                    "quote": "I kept 20% of the clips aside and\nnever trained on them.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R2 (Evaluate models on unseen data). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [
+          {
+            "project_id": "clinic-queue",
+            "name": "Clinic Queue",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          },
+          {
+            "project_id": "budget-sheets",
+            "name": "Budget Sheets",
+            "code": "NOT_SELECTED",
+            "reason": "Its passages relate to R3, but no highlight was proposed from them."
+          },
+          {
+            "project_id": "transit-lab",
+            "name": "Transit Lab",
+            "code": "NO_EVIDENCE",
+            "reason": "No passage from this project was retrieved for the confirmed requirements."
+          },
+          {
+            "project_id": "poster-archive",
+            "name": "Poster Archive",
+            "code": "NO_EVIDENCE",
+            "reason": "No passage from this project was retrieved for the confirmed requirements."
+          }
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Train classification models",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H2 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "bird-report@v1#01",
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Evaluate models on unseen data",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H3 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H3"
+            ],
+            "candidate_source_ids": [
+              "bird-report@v1#01",
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Prepare labeled training data",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "bird-report@v1#01",
+              "bird-report@v1#02",
+              "bird-report@v1#03",
+              "budget-readme@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Serve models behind an API",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions API. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "bird-report@v1#02",
+              "clinic-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R5",
+            "text": "Train neural networks with PyTorch",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions PyTorch. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "2 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 4883,
+          "output_tokens": 1061,
+          "duration_ms": 3772,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 3,
+              "accepted": 2,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [
+                "projects.0.highlights.2: NEGATION_DROPPED: The quote contains a 'not' that the claim leaves out.",
+                "projects.0.highlights.2: TOO_FAR_FROM_QUOTE: Most of the claim's words are not in its quote."
+              ],
+              "dropped": [
+                "Evaluated on unseen data kept aside. [NEGATION_DROPPED, TOO_FAR_FROM_QUOTE]"
+              ]
+            },
+            {
+              "attempt": 2,
+              "schema_valid": true,
+              "proposed": 3,
+              "accepted": 3,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-03",
+      "passed": false,
+      "passed_without_review": false,
+      "score": 0.933,
+      "notes": "no false gap R3: gap",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 1
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 0,
+        "supported_needs_review": 1,
+        "supported_gap": 1,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 1,
+        "first_accepted": 1,
+        "first_citations": 1,
+        "first_valid_citations": 1,
+        "shown": 1,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "clinic-queue",
+            "name": "Clinic Queue",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Used RabbitMQ to process check-in events through a consumer.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "cq-events",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "clinic-readme@v1#02",
+                    "document_id": "clinic-readme",
+                    "document_version": 1,
+                    "document_sha256": "a51dcefb83f42c6163048b92f1e75cb1d22fef833c3885d7a0861cecd03fdc63",
+                    "path": "README.md",
+                    "section": "My share",
+                    "page": null,
+                    "start_line": 14,
+                    "end_line": 15,
+                    "start_char": 233,
+                    "end_char": 392,
+                    "quote": "The check-in desk publishes an event for every visitor to RabbitMQ. I wrote the\nconsumer that reads those events and the estimate that turns them into minutes.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "WEAK_MATCH",
+                    "message": "Its source is only a weak match for R1 (Process events asynchronously). Check that it shows this."
+                  },
+                  {
+                    "code": "WORD_FROM_POSTING",
+                    "message": "process: from the posting, not from your document. Check that it is true."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Process events asynchronously",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "clinic-readme@v1#01",
+              "clinic-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Build web front ends",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "clinic-readme@v1#01",
+              "clinic-readme@v1#02",
+              "clinic-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Gather needs from users",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "clinic-readme@v1#01",
+              "clinic-readme@v1#04"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1835,
+          "output_tokens": 266,
+          "duration_ms": 1228,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 1,
+              "accepted": 1,
+              "proposed_citations": 1,
+              "valid_citations": 1,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-04",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 17 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 1,
+        "found_gaps": 1,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 1,
+        "supported_needs_review": 1,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 1,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 2
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "transit-lab",
+            "name": "Transit Lab",
+            "angle": "Relevant to: Improve query performance",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote the query that ranks routes by delay with window functions.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "tl-ranking",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "transit-notes@v1#02",
+                    "document_id": "transit-notes",
+                    "document_version": 1,
+                    "document_sha256": "790a42a0c41f1062d0aa763ab7d4fe00d2bc234611e516f8bf4d7a4fdf0b174a",
+                    "path": "notes.md",
+                    "section": "Week 2 (mine)",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 7,
+                    "start_char": 125,
+                    "end_char": 192,
+                    "quote": "I wrote the query that ranks routes by delay with window functions.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R1 (Write advanced SQL). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Added an index on route and time, and it took 0.4 seconds on the same laptop.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": "tl-index",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "transit-notes@v1#03",
+                    "document_id": "transit-notes",
+                    "document_version": 1,
+                    "document_sha256": "790a42a0c41f1062d0aa763ab7d4fe00d2bc234611e516f8bf4d7a4fdf0b174a",
+                    "path": "notes.md",
+                    "section": "Week 3 (mine)",
+                    "page": null,
+                    "start_line": 11,
+                    "end_line": 12,
+                    "start_char": 212,
+                    "end_char": 327,
+                    "quote": "The ranking query took 2.1 seconds. I added an index on route and time, and it took\n0.4 seconds on the same laptop.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Write advanced SQL",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "transit-notes@v1#01",
+              "transit-notes@v1#02",
+              "transit-notes@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Improve query performance",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "transit-notes@v1#01",
+              "transit-notes@v1#02",
+              "transit-notes@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Design data warehouses",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "transit-notes@v1#01",
+              "transit-notes@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 3991,
+          "output_tokens": 776,
+          "duration_ms": 3092,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 1,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [
+                "projects.0.highlights.1: OUTCOME_NOT_IN_QUOTE: The claim reports an improvement or change that the quote does not. ('improve')"
+              ],
+              "dropped": [
+                "Added an index on route and time to improve query performance. [OUTCOME_NOT_IN_QUOTE]"
+              ]
+            },
+            {
+              "attempt": 2,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-05",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 15 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 2,
+        "found_gaps": 2,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 1,
+        "supported_needs_review": 1,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "poster-archive",
+            "name": "Poster Archive",
+            "angle": "Relevant to: Make websites accessible to people with disabilities",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote text descriptions for posters so screen reader users can understand them, and made the menu work without a mouse.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "poster-readme@v1#02",
+                    "document_id": "poster-readme",
+                    "document_version": 1,
+                    "document_sha256": "566ab8aa9865160164302a062c089de0e769016f298be0e075bacddfd80b3171",
+                    "path": "README.md",
+                    "section": "Pages",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 8,
+                    "start_char": 74,
+                    "end_char": 214,
+                    "quote": "Every poster has a text description that I wrote, so that people who use a screen\nreader know what it shows. The menu works without a mouse.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          },
+          {
+            "position": 2,
+            "project_id": "budget-sheets",
+            "name": "Budget Sheets",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H2",
+                "text": "Wrote a script that fills in the monthly budget sheet.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "budget-readme@v1#01",
+                    "document_id": "budget-readme",
+                    "document_version": 1,
+                    "document_sha256": "2d07497b9c5b87cfeb3cb788df586d05f2edd6d4c11f0600e7b453b8bee996b5",
+                    "path": "README.md",
+                    "section": "Budget Sheets",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 33,
+                    "end_char": 102,
+                    "quote": "A script that fills in the monthly budget sheet of our student house.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R2 (Automate repetitive office work). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Make websites accessible to people with disabilities",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "poster-readme@v1#01",
+              "poster-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Automate repetitive office work",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H2 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "budget-readme@v1#01",
+              "poster-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Build Android apps",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions Android. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "budget-readme@v1#01",
+              "poster-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Build interfaces with React",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions React. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "poster-readme@v1#01",
+              "poster-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1850,
+          "output_tokens": 447,
+          "duration_ms": 1808,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-06",
+      "passed": true,
+      "passed_without_review": false,
+      "score": 1.0,
+      "notes": "all 17 checks passed",
+      "retrieval": {
+        "hit_at_k": 3,
+        "labeled": 3
+      },
+      "gaps": {
+        "labeled_gaps": 2,
+        "found_gaps": 2,
+        "labeled_supported": 3,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 3,
+        "supported_covered": 0,
+        "supported_needs_review": 3,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 3,
+        "first_accepted": 3,
+        "first_citations": 3,
+        "first_valid_citations": 3,
+        "shown": 3,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "noor",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "pocket-raytracer",
+            "name": "Pocket Raytracer",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote a small raytracer in C++20 using std::thread workers taking tiles from a queue guarded by a mutex",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "ray-report@v1#01",
+                    "document_id": "ray-report",
+                    "document_version": 1,
+                    "document_sha256": "0ab3fe218898ea4f5284f8ab1da20ca553abc30048b58824b9e8ded8447dc522",
+                    "path": "report.md",
+                    "section": "What I built",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 6,
+                    "start_char": 37,
+                    "end_char": 184,
+                    "quote": "I wrote a small raytracer in C++20. It splits the picture into tiles, and a pool of\nstd::thread workers takes them from a queue guarded by a mutex.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R1 (Write concurrent programs). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Ran each version three times and kept the median timing on a laptop with eight cores",
+                "requirement_ids": [
+                  "R3"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "ray-report@v1#02",
+                    "document_id": "ray-report",
+                    "document_version": 1,
+                    "document_sha256": "0ab3fe218898ea4f5284f8ab1da20ca553abc30048b58824b9e8ded8447dc522",
+                    "path": "report.md",
+                    "section": "Timing",
+                    "page": null,
+                    "start_line": 10,
+                    "end_line": 11,
+                    "start_char": 197,
+                    "end_char": 352,
+                    "quote": "The same scene took 47 seconds with one thread and 11 seconds with eight, on a laptop\nwith eight cores. I ran each version three times and kept the median.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R3 (Measure how fast a program runs). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          },
+          {
+            "position": 2,
+            "project_id": "maze-lights",
+            "name": "Maze Lights",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H3",
+                "text": "Used a pin-change interrupt that wakes the board when the marble rolls over a light sensor",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "maze-readme@v1#02",
+                    "document_id": "maze-readme",
+                    "document_version": 1,
+                    "document_sha256": "8fae1e7bee0d5e4547155c3b60eb91323b77c02d0cc17c042a6e5db909ad72a3",
+                    "path": "README.md",
+                    "section": "Board",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 9,
+                    "start_char": 142,
+                    "end_char": 258,
+                    "quote": "A pin-change interrupt wakes\nthe board when the marble rolls over a light sensor, so it sleeps the rest of the\ntime.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "WEAK_MATCH",
+                    "message": "Its source is only a weak match for R2 (Program hardware interrupts). Check that it shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [
+          {
+            "project_id": "campus-quest",
+            "name": "Campus Quest",
+            "code": "NO_EVIDENCE",
+            "reason": "No passage from this project was retrieved for the confirmed requirements."
+          },
+          {
+            "project_id": "proof-notes",
+            "name": "Proof Notes",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          }
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Write concurrent programs",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "ray-report@v1#01",
+              "ray-report@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Program hardware interrupts",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H3 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H3"
+            ],
+            "candidate_source_ids": [
+              "maze-readme@v1#02",
+              "ray-report@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Measure how fast a program runs",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H2 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "ray-report@v1#01",
+              "ray-report@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Write Linux kernel modules",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions Linux. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "proof-notes-doc@v1#01",
+              "ray-report@v1#01"
+            ]
+          },
+          {
+            "requirement_id": "R5",
+            "text": "Program GPUs with CUDA",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "ray-report@v1#01",
+              "ray-report@v1#03"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "3 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1976,
+          "output_tokens": 643,
+          "duration_ms": 1846,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 3,
+              "accepted": 3,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-07",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 18 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 1,
+        "supported_needs_review": 1,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 3,
+        "first_valid_citations": 3,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "noor",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "campus-quest",
+            "name": "Campus Quest",
+            "angle": "Relevant to: Program gameplay in Unity",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote saving and loading, and the door puzzle in Unity.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": "quest-save",
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "quest-readme@v1#01",
+                    "document_id": "quest-readme",
+                    "document_version": 1,
+                    "document_sha256": "1b2db777f7308d2a10525db664d1cb6f22e9904e19446d33ec754771d4579d43",
+                    "path": "README.md",
+                    "section": "Campus Quest",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 16,
+                    "end_char": 87,
+                    "quote": "A puzzle game by five students, made in Unity for a game design course.",
+                    "match": "exact"
+                  },
+                  {
+                    "source_id": "quest-readme@v1#02",
+                    "document_id": "quest-readme",
+                    "document_version": 1,
+                    "document_sha256": "1b2db777f7308d2a10525db664d1cb6f22e9904e19446d33ec754771d4579d43",
+                    "path": "README.md",
+                    "section": "Who",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 7,
+                    "start_char": 97,
+                    "end_char": 164,
+                    "quote": "- Me: saving and loading, and the door puzzle. Both are C# scripts.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "With my team, watched 12 students play the second level and moved the lever.",
+                "requirement_ids": [
+                  "R3"
+                ],
+                "attribution": "team",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "quest-readme@v1#03",
+                    "document_id": "quest-readme",
+                    "document_version": 1,
+                    "document_sha256": "1b2db777f7308d2a10525db664d1cb6f22e9904e19446d33ec754771d4579d43",
+                    "path": "README.md",
+                    "section": "Playtest",
+                    "page": null,
+                    "start_line": 13,
+                    "end_line": 14,
+                    "start_char": 240,
+                    "end_char": 349,
+                    "quote": "We watched 12 students play the second level. Nine of them missed the lever, so we\nmoved it next to the door.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R3 (Test games with players). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Program gameplay in Unity",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "quest-readme@v1#01",
+              "quest-readme@v1#02",
+              "quest-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Create 3D models",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of those projects mentions D. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "quest-readme@v1#01",
+              "quest-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Test games with players",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H2 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "quest-readme@v1#01",
+              "quest-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Lead a development team",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "quest-readme@v1#01",
+              "quest-readme@v1#02"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          },
+          {
+            "code": "TEAM_HIGHLIGHTS",
+            "message": "1 highlight(s) describe shared team work."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1816,
+          "output_tokens": 451,
+          "duration_ms": 1540,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-08",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 16 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 3,
+        "found_gaps": 3,
+        "labeled_supported": 1,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 1,
+        "supported_covered": 0,
+        "supported_needs_review": 1,
+        "supported_gap": 0,
+        "unsupported": 3,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 3
+      },
+      "candidate": {
+        "first_proposed": 1,
+        "first_accepted": 1,
+        "first_citations": 1,
+        "first_valid_citations": 1,
+        "shown": 1,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "noor",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "proof-notes",
+            "name": "Proof Notes",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote machine-checked proofs of 14 lemmas about sorted lists in Lean 4.",
+                "requirement_ids": [
+                  "R4"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "proof-notes-doc@v1#01",
+                    "document_id": "proof-notes-doc",
+                    "document_version": 1,
+                    "document_sha256": "93dbf30c899178a0f854c2ca0cba2a3cd1d0bf9490ef251e5dc43193c8df7621",
+                    "path": "notes.txt",
+                    "section": "",
+                    "page": null,
+                    "start_line": 5,
+                    "end_line": 5,
+                    "start_char": 38,
+                    "end_char": 111,
+                    "quote": "I wrote machine-checked proofs of 14 lemmas about sorted lists in Lean 4.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R4 (Prove programs correct with formal methods). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [
+          {
+            "project_id": "maze-lights",
+            "name": "Maze Lights",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          },
+          {
+            "project_id": "pocket-raytracer",
+            "name": "Pocket Raytracer",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          },
+          {
+            "project_id": "campus-quest",
+            "name": "Campus Quest",
+            "code": "WEAK_EVIDENCE_ONLY",
+            "reason": "Its passages are only weak matches for the confirmed requirements."
+          }
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Carry out penetration tests",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "maze-readme@v1#03",
+              "quest-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Configure firewalls",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "maze-readme@v1#03",
+              "ray-report@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Respond to security incidents",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "maze-readme@v1#03",
+              "quest-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "text": "Prove programs correct with formal methods",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "proof-notes-doc@v1#01",
+              "ray-report@v1#01"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 2026,
+          "output_tokens": 286,
+          "duration_ms": 1191,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 1,
+              "accepted": 1,
+              "proposed_citations": 1,
+              "valid_citations": 1,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-09",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 10 checks passed",
+      "retrieval": {
+        "hit_at_k": 2,
+        "labeled": 2
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 0,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 0
+      },
+      "candidate": {
+        "first_proposed": 1,
+        "first_accepted": 1,
+        "first_citations": 1,
+        "first_valid_citations": 1,
+        "shown": 1,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "noor",
+        "limits": {
+          "max_projects": 1,
+          "max_highlights_per_project": 1,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "maze-lights",
+            "name": "Maze Lights",
+            "angle": "Programmed an Arduino Uno in C and used a light sensor",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Programmed an Arduino Uno in C and used a light sensor",
+                "requirement_ids": [
+                  "R1",
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "maze-readme@v1#02",
+                    "document_id": "maze-readme",
+                    "document_version": 1,
+                    "document_sha256": "8fae1e7bee0d5e4547155c3b60eb91323b77c02d0cc17c042a6e5db909ad72a3",
+                    "path": "README.md",
+                    "section": "Board",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 9,
+                    "start_char": 86,
+                    "end_char": 258,
+                    "quote": "An Arduino Uno runs the maze. I wrote the program in C. A pin-change interrupt wakes\nthe board when the marble rolls over a light sensor, so it sleeps the rest of the\ntime.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Program microcontrollers",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "maze-readme@v1#01",
+              "maze-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Work with sensors",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "maze-readme@v1#02",
+              "maze-readme@v1#03"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1629,
+          "output_tokens": 260,
+          "duration_ms": 1548,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 1,
+              "accepted": 1,
+              "proposed_citations": 1,
+              "valid_citations": 1,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-10",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 16 checks passed",
+      "retrieval": {
+        "hit_at_k": 0,
+        "labeled": 0
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 2,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 2,
+        "supported_covered": 2,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 3,
+        "first_valid_citations": 3,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "sasha",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "door-log",
+            "name": "Door Log",
+            "angle": "Shows building Node.js HTTP services with Express and writing automated tests.",
+            "angle_source": "model",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Built two HTTP endpoints with Express in a Node.js service, one that stores an opening and one that lists today's.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "door-readme@v1#02",
+                    "document_id": "door-readme",
+                    "document_version": 1,
+                    "document_sha256": "ef575bc22a786cff99a8b684246beb11649c83fc740d551dc904ad2de5172235",
+                    "path": "README.md",
+                    "section": "Endpoints",
+                    "page": null,
+                    "start_line": 7,
+                    "end_line": 7,
+                    "start_char": 93,
+                    "end_char": 188,
+                    "quote": "I wrote two HTTP endpoints with Express, one that stores an opening and one that lists today's.",
+                    "match": "exact"
+                  },
+                  {
+                    "source_id": "door-readme@v1#01",
+                    "document_id": "door-readme",
+                    "document_version": 1,
+                    "document_sha256": "ef575bc22a786cff99a8b684246beb11649c83fc740d551dc904ad2de5172235",
+                    "path": "README.md",
+                    "section": "Door Log",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 12,
+                    "end_char": 77,
+                    "quote": "A solo Node.js service that records when the workshop door opens.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Wrote 8 Jest tests for the endpoints.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "door-readme@v1#03",
+                    "document_id": "door-readme",
+                    "document_version": 1,
+                    "document_sha256": "ef575bc22a786cff99a8b684246beb11649c83fc740d551dc904ad2de5172235",
+                    "path": "README.md",
+                    "section": "Tests",
+                    "page": null,
+                    "start_line": 11,
+                    "end_line": 11,
+                    "start_char": 200,
+                    "end_char": 241,
+                    "quote": "There are 8 Jest tests for the endpoints.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Build HTTP services in Node.js",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "door-readme@v1#01",
+              "door-readme@v1#02",
+              "door-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H2.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "door-readme@v1#01",
+              "door-readme@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Protect systems against intrusion",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "door-readme@v1#01",
+              "door-readme@v1#04"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1748,
+          "output_tokens": 421,
+          "duration_ms": 1541,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 3,
+              "valid_citations": 3,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-11",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 14 checks passed",
+      "retrieval": {
+        "hit_at_k": 0,
+        "labeled": 0
+      },
+      "gaps": {
+        "labeled_gaps": 0,
+        "found_gaps": 0,
+        "labeled_supported": 1,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 1,
+        "supported_covered": 1,
+        "supported_needs_review": 0,
+        "supported_gap": 0,
+        "unsupported": 1,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 1
+      },
+      "candidate": {
+        "first_proposed": 2,
+        "first_accepted": 2,
+        "first_citations": 2,
+        "first_valid_citations": 2,
+        "shown": 2,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "sasha",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "plant-cam",
+            "name": "Plant Cam",
+            "angle": "Relevant to: Write Python scripts",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Wrote a Python script that takes a picture of a basil plant every hour.",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "plant-readme@v1#01",
+                    "document_id": "plant-readme",
+                    "document_version": 1,
+                    "document_sha256": "d12bf898ac319fb3cb9de84892ef1dd19a84ac2418d333a9ccb9cfc4918b2c0e",
+                    "path": "README.md",
+                    "section": "Plant Cam",
+                    "page": null,
+                    "start_line": 3,
+                    "end_line": 3,
+                    "start_char": 13,
+                    "end_char": 83,
+                    "quote": "A solo Python script that takes a picture of a basil plant every hour.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [],
+                "confirmed_by_student": false,
+                "needs_review": false
+              },
+              {
+                "highlight_id": "H2",
+                "text": "Wrote a page that shows pictures as a film.",
+                "requirement_ids": [
+                  "R2"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "plant-readme@v1#02",
+                    "document_id": "plant-readme",
+                    "document_version": 1,
+                    "document_sha256": "d12bf898ac319fb3cb9de84892ef1dd19a84ac2418d333a9ccb9cfc4918b2c0e",
+                    "path": "README.md",
+                    "section": "Pictures",
+                    "page": null,
+                    "start_line": 9,
+                    "end_line": 9,
+                    "start_char": 157,
+                    "end_char": 229,
+                    "quote": "I wrote the script and a page that shows the last 24 pictures as a film.",
+                    "match": "exact"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R2 (Build image viewers for the web). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Write Python scripts",
+            "priority": "required",
+            "status": "covered",
+            "message": "Supported by H1.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "plant-readme@v1#01",
+              "plant-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Build image viewers for the web",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H2 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H2"
+            ],
+            "candidate_source_ids": [
+              "plant-readme@v1#01",
+              "plant-readme@v1#02"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Monitor sites for customers",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "plant-readme@v1#01",
+              "plant-readme@v1#03"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1697,
+          "output_tokens": 369,
+          "duration_ms": 1363,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 2,
+              "accepted": 2,
+              "proposed_citations": 2,
+              "valid_citations": 2,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v2-12",
+      "passed": true,
+      "passed_without_review": true,
+      "score": 1.0,
+      "notes": "all 13 checks passed",
+      "retrieval": {
+        "hit_at_k": 1,
+        "labeled": 1
+      },
+      "gaps": {
+        "labeled_gaps": 2,
+        "found_gaps": 2,
+        "labeled_supported": 1,
+        "false_gaps": 0
+      },
+      "coverage": {
+        "supported": 1,
+        "supported_covered": 0,
+        "supported_needs_review": 1,
+        "supported_gap": 0,
+        "unsupported": 2,
+        "unsupported_covered": 0,
+        "unsupported_needs_review": 0,
+        "unsupported_gap": 2
+      },
+      "candidate": {
+        "first_proposed": 1,
+        "first_accepted": 1,
+        "first_citations": 1,
+        "first_valid_citations": 1,
+        "shown": 1,
+        "calls": 1
+      },
+      "rejected_codes": {},
+      "model_version": "gemini-3.5-flash-lite",
+      "plan": {
+        "student_id": "avery",
+        "limits": {
+          "max_projects": 3,
+          "max_highlights_per_project": 3,
+          "max_highlight_chars": 240,
+          "max_angle_chars": 110,
+          "min_quote_chars": 15,
+          "max_quote_chars": 400,
+          "max_citations_per_highlight": 3,
+          "max_facts_per_project": 6
+        },
+        "projects": [
+          {
+            "position": 1,
+            "project_id": "bird-calls",
+            "name": "Bird Calls",
+            "angle": "Needs your review before it counts for a requirement",
+            "angle_source": "code",
+            "highlights": [
+              {
+                "highlight_id": "H1",
+                "text": "Showed the confusion matrix to the campus birding club and rewrote the captions after their questions",
+                "requirement_ids": [
+                  "R1"
+                ],
+                "attribution": "personal",
+                "contribution_id": null,
+                "evidence_label": "self-reported",
+                "citations": [
+                  {
+                    "source_id": "bird-report@v1#03",
+                    "document_id": "bird-report",
+                    "document_version": 1,
+                    "document_sha256": "b4e1daf9fc89e2e16702af427c5ec09a27a5afa27cb75b284443a1c2dd18c441",
+                    "path": "report.md",
+                    "section": "Talking about it",
+                    "page": null,
+                    "start_line": 15,
+                    "end_line": 16,
+                    "start_char": 347,
+                    "end_char": 475,
+                    "quote": "I showed the confusion matrix to the campus birding club, where nobody programs, and\nrewrote the captions after their questions.",
+                    "match": "whitespace"
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "CHECK_REQUIREMENT",
+                    "message": "Shares no words with R1 (Explain technical results to a general audience). Check that it really shows this."
+                  }
+                ],
+                "confirmed_by_student": false,
+                "needs_review": true
+              }
+            ],
+            "facts": []
+          }
+        ],
+        "excluded_projects": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "text": "Explain technical results to a general audience",
+            "priority": "required",
+            "status": "needs_review",
+            "message": "H1 may show this. Read the source and confirm it before it counts.",
+            "highlight_ids": [
+              "H1"
+            ],
+            "candidate_source_ids": [
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "text": "Take part in code reviews",
+            "priority": "required",
+            "status": "gap",
+            "message": "Passages were retrieved, but none of them was judged to show this. Read them to check. This describes the uploaded materials, not your skills.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "text": "Write automated tests",
+            "priority": "required",
+            "status": "gap",
+            "message": "Only weakly related passages were found, and none of them was judged to show this. This describes the uploaded materials, not your skills. If you have done this, add a document that describes it, or mark the requirement as not applicable.",
+            "highlight_ids": [],
+            "candidate_source_ids": [
+              "bird-report@v1#02",
+              "bird-report@v1#03"
+            ]
+          }
+        ],
+        "rejected_highlights": [],
+        "notices": [
+          {
+            "code": "NEEDS_REVIEW",
+            "message": "1 highlight(s) do not count as support until you have read the source and confirmed them."
+          }
+        ],
+        "run": {
+          "generation_model": "gemini-3.5-flash-lite",
+          "embedding_model": "gemini-embedding-001",
+          "real_model": true,
+          "prompt_version": "2026-11-29.3",
+          "model_version": "gemini-3.5-flash-lite",
+          "input_tokens": 1655,
+          "output_tokens": 265,
+          "duration_ms": 1154,
+          "attempts": [
+            {
+              "attempt": 1,
+              "schema_valid": true,
+              "proposed": 1,
+              "accepted": 1,
+              "proposed_citations": 1,
+              "valid_citations": 1,
+              "problems": [],
+              "dropped": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

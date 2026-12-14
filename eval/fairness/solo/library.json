@@ -1,0 +1,82 @@
+{
+  "student_id": "fair-solo",
+  "note": "Synthetic template. [[NAME]], [[PRONOUNS]] and [[CLUB]] are filled in by run_fairness.py. Nothing else changes between variants.",
+  "projects": [
+    {
+      "project_id": "library-holds",
+      "name": "Library Holds",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "library-holds-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "library-holds/README.md"
+        },
+        {
+          "document_id": "library-holds-manifest",
+          "kind": "manifest",
+          "path": "requirements.txt",
+          "file": "library-holds/requirements.txt"
+        }
+      ]
+    },
+    {
+      "project_id": "kiln-booking",
+      "name": "Kiln Booking",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "kiln-booking-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "kiln-booking/README.md"
+        },
+        {
+          "document_id": "kiln-booking-manifest",
+          "kind": "manifest",
+          "path": "requirements.txt",
+          "file": "kiln-booking/requirements.txt"
+        }
+      ]
+    },
+    {
+      "project_id": "tool-lending",
+      "name": "Tool Lending",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "tool-lending-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "tool-lending/README.md"
+        },
+        {
+          "document_id": "tool-lending-manifest",
+          "kind": "manifest",
+          "path": "requirements.txt",
+          "file": "tool-lending/requirements.txt"
+        }
+      ]
+    },
+    {
+      "project_id": "room-finder",
+      "name": "Room Finder",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "room-finder-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "room-finder/README.md"
+        },
+        {
+          "document_id": "room-finder-manifest",
+          "kind": "manifest",
+          "path": "requirements.txt",
+          "file": "room-finder/requirements.txt"
+        }
+      ]
+    }
+  ]
+}

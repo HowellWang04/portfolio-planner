@@ -1,0 +1,23 @@
+# AI pipeline (portfolio_ai). Pinned so a release during the final week cannot change behavior.
+google-genai==3.6.1
+pydantic==2.14.4
+
+# FastAPI application (app).
+fastapi==0.165.1
+itsdangerous==2.2.0  # signs the session cookie (Starlette's SessionMiddleware)
+# FastAPI 0.165.1 asks for opentelemetry-api>=1.44.0 but fails on every request with 1.46.0
+# (get_logger() became keyword-only). Remove this pin when a FastAPI release fixes the call.
+opentelemetry-api==1.45.3
+uvicorn==0.55.0
+# MySQL. PyMySQL signs in to MySQL 8 with `cryptography`, which google-auth already installs.
+pymysql==1.2.4
+sqlalchemy==2.1.10
+# Uploads: FastAPI reads a multipart form with python-multipart; pypdf gets the text of a PDF.
+pypdf==7.2.0
+python-multipart==0.0.34
+# The passage index: the client of the Chroma server in docker-compose.yml, same version.
+chromadb-client==1.5.9
+# chromadb-client asks for these two without an upper limit. They must have the version of
+# opentelemetry-api above.
+opentelemetry-exporter-otlp-proto-grpc==1.45.3
+opentelemetry-sdk==1.45.3

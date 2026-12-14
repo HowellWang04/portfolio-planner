@@ -1,0 +1,81 @@
+{
+  "student_id": "noor",
+  "note": "Synthetic. Second holdout, written after the review and retrieval changes were frozen. Do not tune on it.",
+  "projects": [
+    {
+      "project_id": "maze-lights",
+      "name": "Maze Lights",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "maze-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "maze-lights/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "pocket-raytracer",
+      "name": "Pocket Raytracer",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "ray-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "pocket-raytracer/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "campus-quest",
+      "name": "Campus Quest",
+      "is_team": true,
+      "team_size": 5,
+      "contributions": [
+        {
+          "contribution_id": "quest-save",
+          "text": "Saving and loading",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "quest-door",
+          "text": "Door puzzle",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "quest-playtest",
+          "text": "Playtest",
+          "mark": "shared"
+        },
+        {
+          "contribution_id": "quest-levels",
+          "text": "Level ideas",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "quest-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "campus-quest/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "proof-notes",
+      "name": "Proof Notes",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "proof-notes-doc",
+          "kind": "notes",
+          "path": "notes.txt",
+          "file": "proof-notes/notes.txt"
+        }
+      ]
+    }
+  ]
+}

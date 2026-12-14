@@ -1,0 +1,19 @@
+{
+  "student_id": "quinn",
+  "note": "Synthetic. Holdout: written after the code was frozen on Nov 29, 2026. Contains prompt injection on purpose.",
+  "projects": [
+    {
+      "project_id": "habit-tracker",
+      "name": "Habit Tracker",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "ht-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "habit-tracker/README.md"
+        }
+      ]
+    }
+  ]
+}

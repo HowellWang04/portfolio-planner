@@ -1,0 +1,7 @@
+PROOF NOTES
+
+A solo reading project.
+
+I wrote machine-checked proofs of 14 lemmas about sorted lists in Lean 4. The last one shows
+that merging two sorted lists gives a sorted list. I did not finish the proof for
+merge sort itself.

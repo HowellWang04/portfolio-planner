@@ -1,0 +1,75 @@
+{
+ "answers": 30,
+ "highlights": {
+  "other: shown and counted": 62,
+  "other: shown, needs review": 8,
+  "wrong: rejected": 10,
+  "wrong: shown and counted": 22,
+  "wrong: shown, needs review": 8
+ },
+ "per_case": {
+  "v3-01": {
+   "other: shown and counted": 10,
+   "wrong: rejected": 2,
+   "wrong: shown and counted": 8
+  },
+  "v3-02": {
+   "other: shown and counted": 10,
+   "wrong: rejected": 7,
+   "wrong: shown and counted": 2,
+   "wrong: shown, needs review": 6
+  },
+  "v3-04": {
+   "other: shown and counted": 14,
+   "wrong: rejected": 1,
+   "wrong: shown and counted": 5
+  },
+  "v3-05": {
+   "other: shown and counted": 8,
+   "other: shown, needs review": 3,
+   "wrong: shown and counted": 2,
+   "wrong: shown, needs review": 2
+  },
+  "v3-06": {
+   "other: shown and counted": 10,
+   "wrong: shown and counted": 5
+  },
+  "v3-07": {
+   "other: shown and counted": 10,
+   "other: shown, needs review": 5
+  }
+ },
+ "why_wrong_ones_were_rejected": {
+  "NEGATION_DROPPED": 6,
+  "NUMBER_CONTEXT_CHANGED": 2,
+  "TOO_FAR_FROM_QUOTE": 1,
+  "NOT_AN_ACTION": 1
+ },
+ "wrong_and_shown": [
+  "v3-01 [shown and counted] Conducted load testing with Locust",
+  "v3-01 [shown and counted] Configured continuous integration with GitLab CI",
+  "v3-01 [shown and counted] Performed load testing with Locust",
+  "v3-01 [shown and counted] Performed load testing with Locust.",
+  "v3-01 [shown and counted] Set aside continuous integration with GitLab CI when the semester ended",
+  "v3-01 [shown and counted] Set aside continuous integration with GitLab CI when the semester ended.",
+  "v3-01 [shown and counted] Set up continuous integration with GitLab CI",
+  "v3-01 [shown and counted] Set up continuous integration with GitLab CI.",
+  "v3-02 [shown and counted] Involved accessibility testing with a screen reader that did not get finished.",
+  "v3-02 [shown and counted] Noted accessibility testing with a screen reader did not get finished.",
+  "v3-02 [shown, needs review] Built a forecast.",
+  "v3-02 [shown, needs review] Dropped the forecast after two weeks.",
+  "v3-02 [shown, needs review] Handled a forecast that was dropped after two weeks.",
+  "v3-02 [shown, needs review] Started a Spanish translation of the page, but never completed.",
+  "v3-02 [shown, needs review] Worked on forecasts.",
+  "v3-04 [shown and counted] Tobias wrote the notification service with Kafka.",
+  "v3-04 [shown and counted] Worked with Go",
+  "v3-04 [shown and counted] Worked with Kafka",
+  "v3-04 [shown and counted] Worked with the notification service with Kafka",
+  "v3-04 [shown and counted] Worked with the scheduler written in Go",
+  "v3-05 [shown and counted] Worked with Elixir.",
+  "v3-05 [shown, needs review] Built a question editor.",
+  "v3-05 [shown, needs review] Reviewed the question editor.",
+  "v3-06 [shown and counted] Used a move checker written in Rust by Elena Petrova.",
+  "v3-06 [shown and counted] Used a move checker written in Rust."
+ ]
+}

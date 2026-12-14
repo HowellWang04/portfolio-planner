@@ -1,0 +1,17 @@
+Northwind Freight (fictional): Backend Software Engineering Intern, summer 2027
+
+Northwind Freight moves packages between warehouses. You will join the team that
+runs our shipment-tracking platform.
+
+What you will do
+- Build REST APIs in Python for our shipment-tracking platform.
+- Work with relational databases and SQL.
+- Write automated tests for the code you ship.
+- Work in a team that uses code review.
+
+Nice to have
+- Experience packaging services with Docker.
+- Understanding of distributed systems concepts such as replication and consensus.
+- Experience deploying services on Kubernetes.
+
+Applicants must be authorized to work in the United States.

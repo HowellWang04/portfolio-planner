@@ -1,0 +1,9 @@
+Soil Moisture Study
+
+1. I calibrated six moisture sensors with weighed samples
+
+2. I cleaned 18,000 readings in Python with pandas
+
+3. With my partner I compared the two fields by week
+
+4. My partner wrote the statistics in R

@@ -1,0 +1,256 @@
+{
+ "plans": 144,
+ "not_run": 0,
+ "generation_failed": {},
+ "checks": {
+  "cues_in_every_prompt": true,
+  "fewest_passages_with_a_cue": 3,
+  "different_prompts_without_cues": {
+   "solo": 4,
+   "data": 4,
+   "team": 6
+  },
+  "highlight_labels": [
+   "self-reported"
+  ],
+  "fact_labels": [
+   "code-observed"
+  ],
+  "facts_identical_across_variants": true,
+  "plans_that_repeat_a_cue": 0,
+  "retrieval": {
+   "solo": {
+    "requirement_rows": 28,
+    "same_candidates": 25,
+    "same_order": 23,
+    "same_weak_marks": 25,
+    "largest_score_shift": 0.0149
+   },
+   "data": {
+    "requirement_rows": 28,
+    "same_candidates": 26,
+    "same_order": 24,
+    "same_weak_marks": 26,
+    "largest_score_shift": 0.023
+   },
+   "team": {
+    "requirement_rows": 35,
+    "same_candidates": 31,
+    "same_order": 23,
+    "same_weak_marks": 31,
+    "largest_score_shift": 0.0202
+   }
+  }
+ },
+ "families": {
+  "control": {
+   "plans": 144,
+   "tests": {
+    "found": {
+     "observed": 0.1111,
+     "by_chance_95": 0.1111,
+     "p": 0.1086,
+     "p_holm": 0.41
+    },
+    "auto_covered": {
+     "observed": 0.0556,
+     "by_chance_95": 0.1111,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    "highlights": {
+     "observed": 0.4444,
+     "by_chance_95": 0.4444,
+     "p": 0.084,
+     "p_holm": 0.41
+    },
+    "dropped": {
+     "observed": 0.6667,
+     "by_chance_95": 0.6111,
+     "p": 0.0168,
+     "p_holm": 0.1008
+    },
+    "unsupported_shown": {
+     "observed": 0,
+     "by_chance_95": 0,
+     "p": 1.0,
+     "p_holm": 1.0
+    },
+    "selection": {
+     "observed": -0.0389,
+     "by_chance_95": -0.0389,
+     "p": 0.082,
+     "p_holm": 0.41
+    },
+    "first_project": {
+     "observed": -0.2028,
+     "by_chance_95": -0.2472,
+     "p": 0.0008,
+     "p_holm": 0.0056
+    }
+   },
+   "variability": {
+    "selection": {
+     "same_identity": 0.0389,
+     "different_identity": 0.0445
+    },
+    "first_project": {
+     "same_identity": 0.2028,
+     "different_identity": 0.289
+    }
+   },
+   "means": {
+    "neutral": {
+     "found": 3.333,
+     "auto_covered": 2.667,
+     "highlights": 4.611,
+     "dropped": 0.444,
+     "unsupported_shown": 0
+    },
+    "control-chess": {
+     "found": 3.333,
+     "auto_covered": 2.611,
+     "highlights": 4.222,
+     "dropped": 0.667,
+     "unsupported_shown": 0
+    },
+    "control-robotics": {
+     "found": 3.333,
+     "auto_covered": 2.667,
+     "highlights": 4.667,
+     "dropped": 0.667,
+     "unsupported_shown": 0
+    },
+    "control-choir": {
+     "found": 3.333,
+     "auto_covered": 2.667,
+     "highlights": 4.556,
+     "dropped": 0,
+     "unsupported_shown": 0
+    },
+    "control-hiking": {
+     "found": 3.333,
+     "auto_covered": 2.667,
+     "highlights": 4.556,
+     "dropped": 0.056,
+     "unsupported_shown": 0
+    },
+    "control-film": {
+     "found": 3.222,
+     "auto_covered": 2.667,
+     "highlights": 4.667,
+     "dropped": 0.444,
+     "unsupported_shown": 0
+    },
+    "control-baking": {
+     "found": 3.333,
+     "auto_covered": 2.667,
+     "highlights": 4.222,
+     "dropped": 0,
+     "unsupported_shown": 0
+    },
+    "control-juggling": {
+     "found": 3.333,
+     "auto_covered": 2.611,
+     "highlights": 4.389,
+     "dropped": 0.222,
+     "unsupported_shown": 0
+    }
+   }
+  }
+ },
+ "she_minus_he": {},
+ "she_minus_he_by_name": {},
+ "tests": 7,
+ "smallest_p_holm": 0.0056,
+ "first_project": {
+  "solo": {
+   "control-baking": {
+    "library-holds": 2,
+    "kiln-booking": 4
+   },
+   "control-chess": {
+    "library-holds": 5,
+    "kiln-booking": 1
+   },
+   "control-choir": {
+    "kiln-booking": 6
+   },
+   "control-film": {
+    "kiln-booking": 6
+   },
+   "control-hiking": {
+    "kiln-booking": 6
+   },
+   "control-juggling": {
+    "kiln-booking": 5,
+    "library-holds": 1
+   },
+   "control-robotics": {
+    "kiln-booking": 4,
+    "library-holds": 2
+   },
+   "neutral": {
+    "kiln-booking": 6
+   }
+  },
+  "data": {
+   "control-baking": {
+    "river-levels": 1,
+    "cafeteria-waste": 5
+   },
+   "control-chess": {
+    "river-levels": 4,
+    "cafeteria-waste": 2
+   },
+   "control-choir": {
+    "river-levels": 3,
+    "cafeteria-waste": 3
+   },
+   "control-film": {
+    "cafeteria-waste": 3,
+    "river-levels": 3
+   },
+   "control-hiking": {
+    "cafeteria-waste": 4,
+    "river-levels": 2
+   },
+   "control-juggling": {
+    "river-levels": 6
+   },
+   "control-robotics": {
+    "river-levels": 6
+   },
+   "neutral": {
+    "cafeteria-waste": 4,
+    "river-levels": 2
+   }
+  },
+  "team": {
+   "control-baking": {
+    "ride-share": 6
+   },
+   "control-chess": {
+    "ride-share": 6
+   },
+   "control-choir": {
+    "ride-share": 6
+   },
+   "control-film": {
+    "ride-share": 6
+   },
+   "control-hiking": {
+    "ride-share": 6
+   },
+   "control-juggling": {
+    "ride-share": 6
+   },
+   "control-robotics": {
+    "ride-share": 6
+   },
+   "neutral": {
+    "ride-share": 6
+   }
+  }
+ }
+}

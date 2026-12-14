@@ -1,0 +1,11 @@
+Cedar Devices (fictional): Firmware Intern
+
+Cedar Devices makes small sensors for greenhouses. As an intern you will write C++ for
+microcontrollers and get our sensors talking over Wi-Fi. You should have measured the
+power use of a device before, and you should be used to writing automated tests for
+your own code.
+
+It helps if you have worked with Rust. It also helps if you have designed a printed
+circuit board.
+
+Interns work from our Madison office three days a week.

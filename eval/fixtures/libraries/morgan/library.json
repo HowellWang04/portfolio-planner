@@ -1,0 +1,81 @@
+{
+  "student_id": "morgan",
+  "note": "Synthetic. Holdout: written after the code was frozen on Nov 29, 2026. Do not tune on it.",
+  "projects": [
+    {
+      "project_id": "tide-clock",
+      "name": "Tide Clock",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "tide-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "tide-clock/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "parking-sim",
+      "name": "Parking Garage Simulator",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "parking-report",
+          "kind": "report",
+          "path": "report.md",
+          "file": "parking-sim/report.md"
+        }
+      ]
+    },
+    {
+      "project_id": "shelter-match",
+      "name": "Shelter Match",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {
+          "contribution_id": "sm-search",
+          "text": "Search filters",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "sm-mail",
+          "text": "Nightly email job",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "sm-study",
+          "text": "Watching volunteers use the search page",
+          "mark": "shared"
+        },
+        {
+          "contribution_id": "sm-schema",
+          "text": "Database schema",
+          "mark": "not_sure"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "shelter-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "shelter-match/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "library-loans",
+      "name": "Library Loans",
+      "is_team": false,
+      "documents": [
+        {
+          "document_id": "loans-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "library-loans/README.md"
+        }
+      ]
+    }
+  ]
+}

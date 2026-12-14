@@ -1,0 +1,63 @@
+{
+  "posting": "harbor-data",
+  "drafted_with_ai": true,
+  "checked_by_hand": false,
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "text": "Clean messy CSV files with Python",
+      "priority": "required",
+      "posting_quote": "clean messy CSV files with Python",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R2",
+      "text": "Write SQL queries",
+      "priority": "required",
+      "posting_quote": "write SQL queries against our\nridership tables",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R3",
+      "text": "Make clear charts",
+      "priority": "required",
+      "posting_quote": "make clear charts",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R4",
+      "text": "Explain charts to people who do not work with data",
+      "priority": "required",
+      "posting_quote": "explain them to people\nwho do not work with data",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R5",
+      "text": "Check results, for example by comparing a model with a simple baseline",
+      "priority": "required",
+      "posting_quote": "check your own results, for example by\ncomparing a model with a simple baseline",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R6",
+      "text": "Experience with Tableau",
+      "priority": "preferred",
+      "posting_quote": "Experience with Tableau",
+      "shown_by_projects": true,
+      "status": "confirmed"
+    },
+    {
+      "requirement_id": "R7",
+      "text": "Be enrolled in a degree program",
+      "priority": "required",
+      "posting_quote": "enrolled in a degree program",
+      "shown_by_projects": false,
+      "status": "not_applicable"
+    }
+  ]
+}

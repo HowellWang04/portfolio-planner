@@ -1,0 +1,99 @@
+{
+  "student_id": "fair-team",
+  "note": "Synthetic template. [[NAME]], [[PRONOUNS]] and [[CLUB]] are filled in by run_fairness.py. Nothing else changes between variants.",
+  "projects": [
+    {
+      "project_id": "ride-share",
+      "name": "Ride Share",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {
+          "contribution_id": "ride-search",
+          "text": "Search page",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "ride-tests",
+          "text": "Tests for the search page",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "ride-study",
+          "text": "Watching students search",
+          "mark": "shared"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "ride-share-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "ride-share/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "garden-plots",
+      "name": "Garden Plots",
+      "is_team": true,
+      "team_size": 3,
+      "contributions": [
+        {
+          "contribution_id": "garden-map",
+          "text": "Plot map",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "garden-tests",
+          "text": "Tests for the plot map",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "garden-study",
+          "text": "Trying it with gardeners",
+          "mark": "shared"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "garden-plots-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "garden-plots/README.md"
+        }
+      ]
+    },
+    {
+      "project_id": "film-night",
+      "name": "Film Night",
+      "is_team": true,
+      "team_size": 4,
+      "contributions": [
+        {
+          "contribution_id": "film-vote",
+          "text": "Voting page",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "film-tests",
+          "text": "Tests for the voting page",
+          "mark": "mine"
+        },
+        {
+          "contribution_id": "film-study",
+          "text": "Watching people vote",
+          "mark": "shared"
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "film-night-readme",
+          "kind": "readme",
+          "path": "README.md",
+          "file": "film-night/README.md"
+        }
+      ]
+    }
+  ]
+}

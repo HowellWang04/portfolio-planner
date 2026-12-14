@@ -1,0 +1,10 @@
+# Keep secrets and local files out of the build context, whatever the Dockerfile copies.
+.env
+.env.*
+.venv/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

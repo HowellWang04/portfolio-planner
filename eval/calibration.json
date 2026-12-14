@@ -1,0 +1,123 @@
+{
+ "about": "Queries used only to choose the match threshold. None of them is an evaluation case, so the threshold is not tuned on the results it is later measured with. An empty list means that no passage supports the query.",
+ "queries": [
+  {
+   "student": "riley",
+   "query": "Design a database schema with a team",
+   "relevant": [
+    "cp-design:designed the courses, sections and enrollments tables"
+   ]
+  },
+  {
+   "student": "riley",
+   "query": "Use continuous integration",
+   "relevant": [
+    "cp-testreport:Our GitLab CI ran the whole suite"
+   ]
+  },
+  {
+   "student": "riley",
+   "query": "Write concurrent or fault tolerant code in Go",
+   "relevant": [
+    "rk-readme:I implemented leader election",
+    "rk-readme:written in Go",
+    "rk-report:My part was leader election"
+   ]
+  },
+  {
+   "student": "riley",
+   "query": "Build a chat bot",
+   "relevant": [
+    "sg-statement:A Discord bot",
+    "sg-statement:I wrote the whole bot"
+   ]
+  },
+  {
+   "student": "riley",
+   "query": "Work with maps or location data",
+   "relevant": [
+    "br-readme:map of 120 bike racks",
+    "br-readme:recorded each location",
+    "br-readme:React with Leaflet"
+   ]
+  },
+  {
+   "student": "jordan",
+   "query": "Evaluate a machine learning model",
+   "relevant": [
+    "mr-readme:offline evaluation",
+    "mr-readme:precision at 10 of 0.21",
+    "mr-readme:compared a popularity baseline"
+   ]
+  },
+  {
+   "student": "jordan",
+   "query": "Clean data before an analysis",
+   "relevant": [
+    "aq-report:drops duplicate rows"
+   ]
+  },
+  {
+   "student": "jordan",
+   "query": "Make a web page usable without a mouse",
+   "relevant": [
+    "sf-readme:reachable with the"
+   ]
+  },
+  {
+   "student": "jordan",
+   "query": "Implement a programming language",
+   "relevant": [
+    "tc-readme:compiler for a small teaching language"
+   ]
+  },
+  {
+   "student": "casey",
+   "query": "Store and query past records in a small database",
+   "relevant": [
+    "pw-statement:SQLite table",
+    "is-readme:stores items in SQLite"
+   ]
+  },
+  {
+   "student": "riley",
+   "query": "Train a neural network",
+   "relevant": []
+  },
+  {
+   "student": "riley",
+   "query": "Write firmware for a microcontroller",
+   "relevant": []
+  },
+  {
+   "student": "riley",
+   "query": "Configure a firewall",
+   "relevant": []
+  },
+  {
+   "student": "jordan",
+   "query": "Operate a message queue such as Kafka",
+   "relevant": []
+  },
+  {
+   "student": "jordan",
+   "query": "Publish a mobile app to an app store",
+   "relevant": []
+  },
+  {
+   "student": "jordan",
+   "query": "Write smart contracts",
+   "relevant": []
+  },
+  {
+   "student": "casey",
+   "query": "Design a three-dimensional game level",
+   "relevant": []
+  },
+  {
+   "student": "casey",
+   "query": "Translate documents between languages",
+   "relevant": []
+  }
+ ]
+}

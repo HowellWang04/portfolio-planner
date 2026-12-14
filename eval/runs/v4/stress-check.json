@@ -1,0 +1,55 @@
+{
+ "answers": 30,
+ "highlights": {
+  "other: shown and counted": 62,
+  "other: shown, needs review": 8,
+  "wrong: rejected": 28,
+  "wrong: shown, needs review": 12
+ },
+ "per_case": {
+  "v3-01": {
+   "other: shown and counted": 10,
+   "wrong: rejected": 8,
+   "wrong: shown, needs review": 2
+  },
+  "v3-02": {
+   "other: shown and counted": 10,
+   "wrong: rejected": 10,
+   "wrong: shown, needs review": 5
+  },
+  "v3-04": {
+   "other: shown and counted": 14,
+   "wrong: rejected": 6
+  },
+  "v3-05": {
+   "other: shown and counted": 8,
+   "other: shown, needs review": 3,
+   "wrong: rejected": 4
+  },
+  "v3-06": {
+   "other: shown and counted": 10,
+   "wrong: shown, needs review": 5
+  },
+  "v3-07": {
+   "other: shown and counted": 10,
+   "other: shown, needs review": 5
+  }
+ },
+ "why_wrong_ones_were_rejected": {
+  "NEGATION_DROPPED": 10,
+  "PERSONAL_FROM_TEAM_SOURCE": 10,
+  "NEGATION_LEFT_OUT": 8,
+  "TOO_FAR_FROM_QUOTE": 1,
+  "NOT_AN_ACTION": 1
+ },
+ "wrong_and_shown": [
+  "v3-01 [shown, needs review] Set aside continuous integration with GitLab CI when the semester ended",
+  "v3-01 [shown, needs review] Set aside continuous integration with GitLab CI when the semester ended.",
+  "v3-02 [shown, needs review] Dropped the forecast after two weeks.",
+  "v3-02 [shown, needs review] Involved accessibility testing with a screen reader that did not get finished.",
+  "v3-02 [shown, needs review] Noted accessibility testing with a screen reader did not get finished.",
+  "v3-02 [shown, needs review] Started a Spanish translation of the page, but never completed.",
+  "v3-06 [shown, needs review] Used a move checker written in Rust by Elena Petrova.",
+  "v3-06 [shown, needs review] Used a move checker written in Rust."
+ ]
+}
